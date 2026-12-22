@@ -180,6 +180,22 @@ h1,.section h2{font-family:Tajawal,Georgia,serif;font-weight:700}
 #toTop.show{opacity:1;pointer-events:auto}
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.product,.cat{transition:none}}
+.badge.dz{border-color:var(--green);color:var(--green)}
+#dzBtn{white-space:nowrap}
+.promo{background:var(--gold);color:#17130d;text-align:center;font-size:13px;font-weight:700;padding:8px 10px}
+nav{gap:15px}
+.feat .product{position:relative}
+.feat .product::before{content:"Hot";position:absolute;top:10px;right:10px;z-index:2;background:var(--gold);color:#17130d;font-size:11px;font-weight:700;padding:3px 9px;border-radius:2px}
+.story{display:grid;grid-template-columns:1.1fr 1fr;gap:34px;align-items:center;background:#1b1713}
+.story p{color:var(--muted);line-height:2;margin:12px 0 20px}
+.pillars{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.pillars li{border:1px solid var(--line);background:var(--panel);padding:16px 18px}
+.pillars b{display:block;color:var(--gold);margin-bottom:5px}.pillars span{color:var(--muted);font-size:14px}
+.faq{max-width:780px;display:grid;gap:10px;margin-top:18px}
+.faq details{border:1px solid var(--line);background:var(--panel);padding:14px 18px}
+.faq summary{cursor:pointer;font-weight:700;color:var(--cream)}.faq details[open] summary{color:var(--gold)}
+.faq p{color:var(--muted);line-height:1.9;margin:10px 0 0}
+@media(max-width:800px){.story{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -188,11 +204,16 @@ h1,.section h2{font-family:Tajawal,Georgia,serif;font-weight:700}
   <span>ÉCLAT BEAUTY — الجمال يبدأ من التفاصيل</span>
 </div>
 
+<div class="promo">✦ عطور • عناية • هدايا • أجهزة — مع توصيل إلى 58 ولاية ✦</div>
 <header>
   <a class="brand" href="#" onclick="showStore();return false;">ÉCLAT BEAUTY<small>BEAUTY • PERFUMES • SKINCARE</small></a>
   <nav id="mainNav" aria-label="التنقل الرئيسي">
-    <a href="#categories" onclick="closeNav()">الأقسام</a>
-    <a href="#products" onclick="closeNav()">المنتجات</a>
+    <a href="#products" onclick="selectCategory('العطور');closeNav();return false">العطور</a>
+    <a href="#products" onclick="selectCategory('المكياج');closeNav();return false">المكياج</a>
+    <a href="#products" onclick="selectCategory('العناية بالبشرة');closeNav();return false">العناية</a>
+    <a href="#products" onclick="selectCategory('الهدايا');closeNav();return false">الهدايا</a>
+    <a href="#products" onclick="selectCategory('الأطفال');closeNav();return false">الأطفال</a>
+    <a href="#products" onclick="selectCategory('أجهزة كهربائية');closeNav();return false">الأجهزة</a>
     <a href="#select" onclick="closeNav()">ÉCLAT SELECT</a>
   </nav>
   <div class="head-actions">
@@ -220,6 +241,26 @@ h1,.section h2{font-family:Tajawal,Georgia,serif;font-weight:700}
     <div><b>تأكيد قبل الشحن</b><span>نراجع طلبك معك أولاً</span></div>
   </div>
 
+  <section class="section" id="featured">
+    <div class="eyebrow">SEASON PICKS</div>
+    <h2>مختارات الموسم</h2>
+    <div class="products feat" id="featuredGrid"></div>
+  </section>
+
+  <section class="section story" id="story">
+    <div>
+      <div class="eyebrow">OUR PROMISE</div>
+      <h2>نختار بعناية، ونوثّق، ونوصّل بثقة</h2>
+      <p>في ÉCLAT BEAUTY نجمع العطور ومستحضرات العناية والهدايا والأجهزة في مكان واحد، ونعرض العلامة التجارية وبلد المنشأ وحالة التوثيق لكل منتج، لتشتري وأنت مطمئن.</p>
+      <a class="btn gold" href="#products">تسوّقي الآن</a>
+    </div>
+    <ol class="pillars">
+      <li><b>01 — نختار</b><span>منتجات منتقاة من علامات وموردين نثق بهم.</span></li>
+      <li><b>02 — نوثّق</b><span>نبيّن العلامة والمنشأ وحالة التوثيق في صفحة كل منتج.</span></li>
+      <li><b>03 — نوصّل</b><span>توصيل إلى 58 ولاية مع الدفع عند الاستلام.</span></li>
+    </ol>
+  </section>
+
   <section class="section" id="categories">
     <div class="eyebrow">CURATED FOR YOU</div>
     <h2>تسوّقي حسب القسم</h2>
@@ -245,6 +286,7 @@ h1,.section h2{font-family:Tajawal,Georgia,serif;font-weight:700}
         <option value="asc">السعر: من الأقل إلى الأعلى</option>
         <option value="desc">السعر: من الأعلى إلى الأقل</option>
       </select>
+      <button type="button" class="pill" id="dzBtn" aria-pressed="false" onclick="toggleDz()">🇩🇿 صنع في الجزائر</button>
     </div>
     <div class="pills" id="categoryPills" role="group" aria-label="تصفية حسب القسم"></div>
     <div class="products" id="productGrid"></div>
@@ -255,13 +297,23 @@ h1,.section h2{font-family:Tajawal,Georgia,serif;font-weight:700}
     <h2>اختيارات تستحق الاكتشاف</h2>
     <p style="color:var(--muted);line-height:2;max-width:760px">مجموعة منتقاة من منتجاتنا الخاصة والعلامات التجارية التي نثق بها. نعرض بيانات العلامة التجارية والمنشأ بوضوح، مع توثيق الأصالة حسب مستندات المورد.</p>
   </section>
+  <section class="section" id="faq">
+    <div class="eyebrow">FAQ</div>
+    <h2>الأسئلة الشائعة</h2>
+    <div class="faq">
+      <details><summary>كيف أطلب؟</summary><p>أضيفي المنتجات إلى السلة، ثم أدخلي بيانات التوصيل. نراجع الطلب معك قبل الشحن.</p></details>
+      <details><summary>كيف أدفع؟</summary><p>الدفع عند الاستلام حالياً، ولا حاجة لبطاقة بنكية.</p></details>
+      <details><summary>كم تبلغ رسوم التوصيل؟</summary><p>تُحسب عند إتمام الطلب حسب الولاية.</p></details>
+      <details><summary>هل المنتجات أصلية؟</summary><p>نعرض في صفحة كل منتج العلامة وبلد المنشأ وحالة التوثيق، لتعرفي مصدره قبل الشراء.</p></details>
+    </div>
+  </section>
 </main>
 
 <footer id="storeFooter">
   <div class="brand">ÉCLAT BEAUTY</div>
   <div class="ft-col"><b>تسوّقي</b><a href="#categories">الأقسام</a><a href="#products">كل المنتجات</a><a href="#select">ÉCLAT SELECT</a></div>
-  <div class="ft-col"><b>الخدمة</b><span>توصيل إلى 58 ولاية</span><span>الدفع عند الاستلام</span><span>تأكيد الطلب قبل الشحن</span></div>
-  <div class="ft-bottom">© 2026 ÉCLAT BEAUTY • نسخة تجريبية</div>
+  <div class="ft-col"><b>الخدمة</b><a href="#faq">الأسئلة الشائعة</a><a href="#faq">التوصيل والدفع</a><a href="#story">من نحن</a></div>
+  <div class="ft-bottom"><span class="badge ok">دفع آمن عند الاستلام</span><br><br>© 2026 ÉCLAT BEAUTY • نسخة تجريبية</div>
 </footer>
 <button id="toTop" aria-label="العودة إلى الأعلى" onclick="scrollTo({top:0,behavior:'smooth'})">↑</button>
 
@@ -311,7 +363,7 @@ h1,.section h2{font-family:Tajawal,Georgia,serif;font-weight:700}
             <div class="field"><label for="pcat">التصنيف</label><select id="pcat"><option>العطور</option><option>المكياج</option><option>العناية بالبشرة</option><option>الهدايا</option><option>الأطفال</option><option>أجهزة كهربائية</option></select></div>
             <div class="field"><label for="pbrand">العلامة التجارية</label><input id="pbrand" placeholder="مثال: Exclusive Collection"></div>
             <div class="field"><label for="ptype">نوع الملكية</label><select id="ptype"><option value="brand">علامة تجارية معروفة</option><option value="own">علامتي الخاصة — Exclusive Collection</option><option value="select">اختيار ÉCLAT SELECT</option></select></div>
-            <div class="field"><label for="porigin">بلد المنشأ</label><input id="porigin" placeholder="مثال: فرنسا"></div>
+            <div class="field"><label for="porigin">بلد المنشأ</label><input id="porigin" placeholder="مثال: الجزائر أو فرنسا"></div>
             <div class="field"><label for="pstock">الكمية في المخزون</label><input id="pstock" type="number" min="0" value="1" required></div>
             <div class="field"><label for="pauth">حالة الأصالة / التوثيق</label><select id="pauth"><option>لم يتم التحقق بعد</option><option>تم التحقق من مستندات المورد</option><option>منتج بعلامتي الخاصة</option></select></div>
 
@@ -475,12 +527,12 @@ h1,.section h2{font-family:Tajawal,Georgia,serif;font-weight:700}
 
 <script>
 const DEFAULT_PRODUCTS = [
-  {id:1,name:"عطر Éclat Élégance",brand:"Exclusive Collection",cat:"العطور",type:"own",origin:"غير محدد",price:4800,stock:12,auth:"منتج بعلامتي الخاصة",img:"",desc:"ماء عطر بلمسة دافئة وأنيقة تدوم طويلاً، مناسب للاستخدام اليومي والمناسبات."},
-  {id:2,name:"كريم ترطيب فاخر",brand:"ÉCLAT SELECT",cat:"العناية بالبشرة",type:"select",origin:"غير محدد",price:2600,stock:8,auth:"لم يتم التحقق بعد",img:"",desc:"تركيبة مرطبة خفيفة تمنح البشرة نعومة وإشراقة متوازنة."},
+  {id:1,name:"عطر Éclat Élégance",brand:"Exclusive Collection",cat:"العطور",type:"own",origin:"الجزائر",price:4800,stock:12,auth:"منتج بعلامتي الخاصة",img:"",desc:"ماء عطر بلمسة دافئة وأنيقة تدوم طويلاً، مناسب للاستخدام اليومي والمناسبات."},
+  {id:2,name:"كريم ترطيب فاخر",brand:"ÉCLAT SELECT",cat:"العناية بالبشرة",type:"select",origin:"الجزائر",price:2600,stock:8,auth:"لم يتم التحقق بعد",img:"",desc:"تركيبة مرطبة خفيفة تمنح البشرة نعومة وإشراقة متوازنة."},
   {id:3,name:"عطر Rose Mystique",brand:"علامة تجريبية",cat:"العطور",type:"brand",origin:"غير محدد",price:5200,stock:5,auth:"لم يتم التحقق بعد",img:"",desc:"مزيج زهري شرقي ناعم بطابع فاخر وحضور متميز."},
   {id:4,name:"مجموعة العناية اليومية",brand:"ÉCLAT SELECT",cat:"الهدايا",type:"select",origin:"غير محدد",price:3900,stock:2,auth:"لم يتم التحقق بعد",img:"",desc:"طقم هدايا متكامل في علبة أنيقة مناسب للإهداء في مختلف المناسبات."},
-  {id:5,name:"لوشن أطفال لطيف",brand:"ÉCLAT SELECT",cat:"الأطفال",type:"select",origin:"غير محدد",price:1800,stock:6,auth:"لم يتم التحقق بعد",img:"",desc:"لوشن مرطب بتركيبة لطيفة للعناية اليومية بالأطفال. منتج تجريبي يمكن تعديله."},
-  {id:6,name:"طقم عناية للأطفال",brand:"Exclusive Collection",cat:"الأطفال",type:"own",origin:"غير محدد",price:3200,stock:4,auth:"منتج بعلامتي الخاصة",img:"",desc:"طقم عناية في علبة أنيقة مناسب للإهداء. منتج تجريبي يمكن تعديله."},
+  {id:5,name:"لوشن أطفال لطيف",brand:"ÉCLAT SELECT",cat:"الأطفال",type:"select",origin:"الجزائر",price:1800,stock:6,auth:"لم يتم التحقق بعد",img:"",desc:"لوشن مرطب بتركيبة لطيفة للعناية اليومية بالأطفال. منتج تجريبي يمكن تعديله."},
+  {id:6,name:"طقم عناية للأطفال",brand:"Exclusive Collection",cat:"الأطفال",type:"own",origin:"الجزائر",price:3200,stock:4,auth:"منتج بعلامتي الخاصة",img:"",desc:"طقم عناية في علبة أنيقة مناسب للإهداء. منتج تجريبي يمكن تعديله."},
   {id:7,name:"مجفف شعر احترافي",brand:"علامة تجريبية",cat:"أجهزة كهربائية",type:"brand",origin:"غير محدد",price:6500,stock:5,auth:"لم يتم التحقق بعد",img:"",desc:"مجفف شعر بقوة عالية وعدة درجات حرارة وسرعات. منتج تجريبي يمكن تعديله."},
   {id:8,name:"مكواة شعر سيراميك",brand:"علامة تجريبية",cat:"أجهزة كهربائية",type:"brand",origin:"غير محدد",price:5200,stock:4,auth:"لم يتم التحقق بعد",img:"",desc:"مكواة بألواح سيراميك وتحكم بالحرارة لتمليس سريع. منتج تجريبي يمكن تعديله."}
 ];
@@ -621,13 +673,43 @@ function selectCategory(cat){
   document.getElementById("products").scrollIntoView({behavior:"smooth"});
 }
 
+function productCard(p){ return `
+    <article class="product">
+      <div class="photo" onclick="openDetail(${p.id})" title="عرض التفاصيل">${renderProductMedia(p)}</div>
+      <div class="info">
+        <small>${esc(p.brand)}</small>
+        <h3 onclick="openDetail(${p.id})">${esc(p.name)}</h3>
+        <div class="price">${fmt(p.price)}</div>
+        <div class="meta">
+          <span>${esc(p.cat)}</span>${isDz(p)?'<span class="badge dz">🇩🇿 صنع في الجزائر</span>':''}
+          <span class="badge ${p.stock===0?'low':p.stock<=3?'warn':'ok'}">${p.stock===0?'نفد المخزون':p.stock<=3?'باقي '+p.stock:'متوفر'}</span>
+        </div>
+        <div class="card-actions">
+          <button class="btn" onclick="addCart(${p.id})" ${p.stock<1?'disabled style="opacity:.5;cursor:not-allowed"':''}>أضف للسلة</button>
+          <button class="btn muted small" onclick="openDetail(${p.id})" aria-label="تفاصيل ${esc(p.name)}">تفاصيل</button>
+        </div>
+      </div>
+    </article>`; }
+function renderFeatured(){
+  const el = document.getElementById("featuredGrid");
+  if(el) el.innerHTML = products.filter(p => p.stock > 0).slice(0,3).map(productCard).join("");
+}
+let onlyDz = false;
+const isDz = p => String(p.origin || "").includes("الجزائر");
+function toggleDz(){
+  onlyDz = !onlyDz;
+  const b = document.getElementById("dzBtn");
+  b.classList.toggle("active", onlyDz);
+  b.setAttribute("aria-pressed", onlyDz);
+  renderStore();
+}
 function renderStore(){
   const q = (document.getElementById("searchInput").value || "").trim().toLowerCase();
   const sort = document.getElementById("sortSelect").value;
   let list = products.filter(p => {
     const matchCat = activeCat === "الكل" || p.cat === activeCat;
     const matchQ = !q || p.name.toLowerCase().includes(q) || p.brand.toLowerCase().includes(q) || p.cat.toLowerCase().includes(q);
-    return matchCat && matchQ;
+    return matchCat && matchQ && (!onlyDz || isDz(p));
   });
   if(sort === "asc") list.sort((a,b) => a.price - b.price);
   if(sort === "desc") list.sort((a,b) => b.price - a.price);
@@ -637,25 +719,11 @@ function renderStore(){
     grid.innerHTML = `<div class="empty">لا توجد منتجات مطابقة لبحثك حالياً.</div>`;
     return;
   }
-  grid.innerHTML = list.map(p => `
-    <article class="product">
-      <div class="photo" onclick="openDetail(${p.id})" title="عرض التفاصيل">${renderProductMedia(p)}</div>
-      <div class="info">
-        <small>${esc(p.brand)}</small>
-        <h3 onclick="openDetail(${p.id})">${esc(p.name)}</h3>
-        <div class="price">${fmt(p.price)}</div>
-        <div class="meta">
-          <span>${esc(p.cat)}</span>
-          <span class="badge ${p.stock===0?'low':p.stock<=3?'warn':'ok'}">${p.stock===0?'نفد المخزون':p.stock<=3?'باقي '+p.stock:'متوفر'}</span>
-        </div>
-        <div class="card-actions">
-          <button class="btn" onclick="addCart(${p.id})" ${p.stock<1?'disabled style="opacity:.5;cursor:not-allowed"':''}>أضف للسلة</button>
-          <button class="btn muted small" onclick="openDetail(${p.id})" aria-label="تفاصيل ${esc(p.name)}">تفاصيل</button>
-        </div>
-      </div>
-    </article>`).join("");
+  grid.innerHTML = list.map(productCard).join("");
 }
 
+const _rs = renderStore;
+renderStore = function(){ _rs(); renderFeatured(); };
 function openDetail(id){
   const p = products.find(x => x.id === id);
   if(!p) return;
@@ -863,6 +931,7 @@ async function changePin(){
   toast("تم تغيير رمز الإدارة");
 }
 document.addEventListener("DOMContentLoaded", updatePinHint);
+renderFeatured();
 (function(){
   try{
     const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), {threshold:.08});
