@@ -1,0 +1,1139 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#11100f">
+<title>ÉCLAT BEAUTY | عطور ومستحضرات عناية وأجهزة تجميل</title>
+<meta name="description" content="متجر ÉCLAT BEAUTY: عطور، مكياج، عناية بالبشرة، هدايا وأجهزة كهربائية للتجميل مع توصيل إلى ولايات الجزائر والدفع عند الاستلام.">
+<meta property="og:title" content="ÉCLAT BEAUTY — تألّقك بلمسة استثنائية"><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2311100f'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23d8b978' font-family='Georgia'%3E%C3%89%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#11100f;
+  --panel:#1c1916;
+  --panel2:#24201b;
+  --gold:#d8b978;
+  --cream:#f4eee4;
+  --muted:#b9ad9d;
+  --line:#6e604c;
+  --red:#e08c81;
+  --green:#9ac29b;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--cream);font-family:system-ui,Tahoma,Arial,sans-serif;line-height:1.5}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{
+  outline:2px solid var(--gold);
+  outline-offset:2px;
+}
+.top{padding:9px 5%;background:#080807;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{position:sticky;top:0;z-index:10;background:#11100ff0;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:13px 5%;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font:24px Georgia,serif;letter-spacing:3px;color:var(--gold);line-height:1.1}
+.brand small{display:block;font:9px system-ui;letter-spacing:3px;color:var(--muted);text-align:center;margin-top:2px}
+nav{display:flex;gap:20px;font-size:14px;align-items:center}
+a{color:inherit;text-decoration:none}
+nav a:hover{color:var(--gold)}
+.head-actions{display:flex;gap:8px;align-items:center}
+.menu-btn{display:none;border:1px solid var(--line);background:transparent;color:var(--cream);padding:8px 11px;border-radius:2px}
+.btn{border:1px solid var(--gold);background:transparent;color:var(--gold);padding:9px 14px;border-radius:2px;transition:.2s}
+.btn:hover{background:#d8b97818}
+.btn.gold{background:var(--gold);color:#17130d;font-weight:700}
+.btn.gold:hover{background:#e5c98d}
+.btn.danger{border-color:var(--red);color:var(--red)}
+.btn.danger:hover{background:#e08c8118}
+.btn.muted{border-color:var(--line);color:var(--muted)}
+.btn.small{padding:5px 9px;font-size:12px}
+.hero{padding:55px 7%;display:grid;grid-template-columns:1.1fr .9fr;gap:25px;align-items:center;min-height:400px;background:radial-gradient(circle at 75% 50%,#4b3828,#211b16 35%,#11100f 72%)}
+.eyebrow{font-size:11px;letter-spacing:3px;color:var(--gold)}
+h1{font:clamp(34px,6vw,64px)/1.18 Georgia,serif;margin:15px 0}
+h1 span{color:var(--gold);font-style:italic}
+.hero p{color:#c9bdad;line-height:1.9;max-width:540px}
+.visual{height:270px;display:grid;place-items:center}
+.bottle{width:115px;height:170px;border:2px solid #d8bb80;border-radius:17px 17px 24px 24px;background:linear-gradient(100deg,#d8c39d,#795a38 55%,#251b13);position:relative;box-shadow:0 20px 50px #0009}
+.bottle:before{content:"";position:absolute;top:-31px;left:36px;width:40px;height:31px;background:linear-gradient(90deg,#9c763c,#efd9a6,#8b652f)}
+.bottle:after{content:"ÉCLAT";position:absolute;top:70px;left:0;right:0;text-align:center;color:#f4eee4;text-shadow:0 1px 4px #000;font:18px Georgia;letter-spacing:2px}
+.section{padding:42px 5%}
+.section h2{font:30px Georgia;margin:8px 0 20px}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.cat{padding:22px;background:linear-gradient(130deg,#33271c,#191613);border:1px solid var(--line);min-height:110px;text-align:right;width:100%;transition:.2s}
+.cat:hover,.cat.active{border-color:var(--gold);background:linear-gradient(130deg,#443323,#211c17)}
+.cat b{color:var(--gold);font:21px Georgia;display:block}
+.cat small{display:block;color:var(--muted);margin-top:8px}
+.toolbar{display:grid;grid-template-columns:1fr auto;gap:12px;margin-bottom:18px;align-items:center}
+.search-wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.search{flex:1;min-width:210px;background:#11100f;border:1px solid var(--line);padding:10px 12px;color:var(--cream);border-radius:2px}
+.sort-select{background:#11100f;border:1px solid var(--line);padding:10px;color:var(--cream);border-radius:2px}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.pill{display:inline-flex;align-items:center;padding:6px 12px;border:1px solid var(--line);background:transparent;color:var(--muted);font-size:12px;border-radius:2px;transition:.2s}
+.pill:hover,.pill.active{border-color:var(--gold);color:#17130d;background:var(--gold);font-weight:700}
+.badge{display:inline-block;padding:3px 7px;border:1px solid var(--line);font-size:11px;border-radius:2px;color:var(--muted)}
+.badge.ok{border-color:var(--green);color:var(--green)}
+.badge.warn{border-color:var(--gold);color:var(--gold)}
+.badge.low{border-color:var(--red);color:var(--red)}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.product{background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column}
+.photo{height:185px;display:grid;place-items:center;background:radial-gradient(circle,#59442e,#211a14 70%);overflow:hidden;position:relative;cursor:pointer}
+.photo img{width:100%;height:100%;object-fit:cover}
+.shape{height:105px;width:65px;border:1px solid #d8b978;border-radius:10px 10px 18px 18px;background:linear-gradient(100deg,#c8b181,#715132,#261b13);position:relative}
+.shape:before{content:"";position:absolute;top:-16px;left:20px;width:24px;height:17px;background:#c5a66c}
+.shape.cream{width:95px;height:75px;border-radius:9px;background:linear-gradient(120deg,#eee0c6,#8e765b)}
+.shape.cream:before{display:none}
+.info{padding:13px;display:flex;flex-direction:column;flex:1}
+.info small{color:var(--gold)}
+.info h3{font-size:15px;margin:7px 0;cursor:pointer}
+.info h3:hover{color:var(--gold)}
+.price{color:var(--gold);font-weight:700}
+.meta{font-size:11px;color:var(--muted);margin-top:6px;display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.card-actions{display:grid;grid-template-columns:1fr auto;gap:7px;margin-top:auto;padding-top:11px}
+footer{border-top:1px solid var(--line);padding:25px 5%;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:15px;font-size:13px}
+.empty{grid-column:1/-1;text-align:center;padding:36px;background:var(--panel);border:1px dashed var(--line);color:var(--muted)}
+#admin{display:none;min-height:70vh;padding:25px 4%}
+.admin-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.admin-layout{display:grid;grid-template-columns:210px 1fr;gap:18px;margin-top:20px}
+.side{background:var(--panel);border:1px solid var(--line);padding:12px;height:max-content}
+.side button{display:block;width:100%;text-align:right;background:transparent;color:var(--cream);border:0;padding:12px;border-bottom:1px solid var(--line)}
+.side button:last-child{border-bottom:0}
+.side button.active,.side button:hover{color:var(--gold)}
+.workspace{min-width:0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:18px}
+.stat{background:var(--panel);border:1px solid var(--line);padding:15px}
+.stat small{color:var(--muted)}
+.stat strong{display:block;color:var(--gold);font-size:22px;margin-top:8px}
+.panel{background:var(--panel);border:1px solid var(--line);padding:17px;margin-bottom:15px}
+.panel h3{margin:0 0 15px;color:var(--gold);font-weight:600}
+.formgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.field label{display:block;color:var(--muted);font-size:12px;margin-bottom:5px}
+.field input,.field select,.field textarea{width:100%;background:#11100f;border:1px solid var(--line);padding:10px;color:var(--cream);border-radius:2px}
+.field.full{grid-column:1/-1}
+.upload-actions{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.upload-btn{cursor:pointer;display:inline-flex;align-items:center;gap:6px;margin:0 !important;color:var(--gold) !important;border:1px solid var(--gold);padding:7px 12px;font-size:13px;border-radius:2px;background:transparent;transition:.2s}
+.upload-btn:hover{background:#d8b97818}
+.img-preview-box{display:none;align-items:center;gap:12px;background:#11100f;border:1px solid var(--line);padding:10px;border-radius:2px;margin-top:6px}
+.img-preview-box img{width:76px;height:76px;object-fit:cover;border:1px solid var(--gold);border-radius:2px}
+.thumb{width:44px;height:44px;object-fit:cover;border:1px solid var(--line);border-radius:2px;display:block}
+.thumb-placeholder{width:44px;height:44px;display:grid;place-items:center;background:#11100f;border:1px solid var(--line);color:var(--muted);font-size:10px;border-radius:2px}
+.tablewrap{overflow:auto}
+table{width:100%;border-collapse:collapse;min-width:720px;font-size:13px}
+th,td{text-align:right;padding:11px 9px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{color:var(--gold);font-weight:600}
+td{color:#e7ddcf}
+.notice{background:var(--panel2);border-right:3px solid var(--gold);padding:12px;color:#d8c8ae;line-height:1.8;font-size:13px;margin-bottom:15px}
+.hidden{display:none!important}
+.overlay{display:none;position:fixed;inset:0;background:#000d;z-index:30;align-items:center;justify-content:center;padding:15px}
+.modal{width:min(580px,100%);max-height:92vh;overflow:auto;background:var(--panel);border:1px solid var(--gold);padding:22px;position:relative}
+.modal-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+.modal-head h2{margin:0;color:var(--gold);font-size:22px}
+.modal input,.modal select,.modal textarea{width:100%;padding:10px;margin:4px 0 10px;background:#111;color:var(--cream);border:1px solid var(--line);border-radius:2px}
+.cart-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.qty-ctrl{display:flex;align-items:center;gap:6px}
+.qty-ctrl button{padding:3px 9px;min-width:28px}
+.summary-box{background:var(--panel2);border:1px solid var(--line);padding:12px;margin:12px 0;font-size:14px}
+.summary-box div{display:flex;justify-content:space-between;margin:5px 0}
+.summary-box .total{border-top:1px solid var(--line);padding-top:8px;margin-top:8px;font-weight:700;color:var(--gold);font-size:16px}
+.detail-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:16px;align-items:start}
+.detail-photo{height:230px;display:grid;place-items:center;background:radial-gradient(circle,#59442e,#211a14 70%);border:1px solid var(--line);overflow:hidden}
+.detail-photo img{width:100%;height:100%;object-fit:cover}
+.detail-list{font-size:13px;color:var(--muted);line-height:1.9;margin:10px 0}
+.detail-list b{color:var(--cream)}
+#toast{display:none;position:fixed;bottom:16px;left:16px;z-index:50;background:var(--gold);color:#15110b;padding:12px 18px;font-weight:600;border-radius:2px;box-shadow:0 8px 25px #0009}
+@media(max-width:780px){
+  .menu-btn{display:inline-block}
+  nav{display:none;position:absolute;top:100%;right:0;left:0;background:var(--panel);border-bottom:1px solid var(--line);padding:12px 5%;flex-direction:column;align-items:flex-start;gap:12px}
+  nav.open{display:flex}
+  .hero{grid-template-columns:1fr;padding:38px 6%}
+  .visual{height:185px}
+  .cats,.products{grid-template-columns:repeat(2,1fr)}
+  .admin-layout{grid-template-columns:1fr}
+  .side{display:grid;grid-template-columns:repeat(2,1fr)}
+  .side button{border:1px solid var(--line);text-align:center}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .toolbar{grid-template-columns:1fr}
+  .detail-grid{grid-template-columns:1fr}
+}
+@media(max-width:430px){
+  header{padding:10px 3%}
+  .brand{font-size:18px}
+  .cats,.products{gap:8px}
+  .photo{height:135px}
+  .info{padding:9px}
+  .formgrid{grid-template-columns:1fr}
+  .field.full{grid-column:auto}
+}
+
+html{scroll-behavior:smooth}::selection{background:var(--gold);color:#17130d}
+body,button,input,select,textarea{font-family:Tajawal,system-ui,Tahoma,Arial,sans-serif}
+h1,.section h2{font-family:Tajawal,Georgia,serif;font-weight:700}
+.product{transition:transform .25s,box-shadow .25s,border-color .25s}
+.product:hover{transform:translateY(-5px);box-shadow:0 16px 36px #000a;border-color:var(--gold)}
+.cat{transition:transform .25s,border-color .25s}.cat:hover{transform:translateY(-3px)}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1px;background:var(--line);border-block:1px solid var(--line);margin:0}
+.trust div{background:var(--panel);padding:20px 18px;text-align:center}
+.trust b{display:block;color:var(--gold);font-size:15px;margin-bottom:4px}.trust span{color:var(--muted);font-size:12.5px}
+#storeFooter{flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:28px}
+.ft-col{display:flex;flex-direction:column;gap:9px;font-size:13px;color:var(--muted)}.ft-col b{color:var(--gold);margin-bottom:3px}.ft-col a:hover{color:var(--gold)}
+.ft-bottom{flex-basis:100%;border-top:1px solid var(--line);padding-top:16px;font-size:12px;color:var(--muted);text-align:center}
+#toTop{position:fixed;bottom:18px;right:18px;z-index:15;width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);background:var(--bg);color:var(--gold);font-size:18px;opacity:0;pointer-events:none;transition:opacity .3s}
+#toTop.show{opacity:1;pointer-events:auto}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.product,.cat{transition:none}}
+.badge.dz{border-color:var(--green);color:var(--green)}
+#dzBtn{white-space:nowrap}
+.promo{background:var(--gold);color:#17130d;text-align:center;font-size:13px;font-weight:700;padding:8px 10px}
+nav{gap:15px}
+.feat .product{position:relative}
+.feat .product::before{content:"Hot";position:absolute;top:10px;right:10px;z-index:2;background:var(--gold);color:#17130d;font-size:11px;font-weight:700;padding:3px 9px;border-radius:2px}
+.story{display:grid;grid-template-columns:1.1fr 1fr;gap:34px;align-items:center;background:#1b1713}
+.story p{color:var(--muted);line-height:2;margin:12px 0 20px}
+.pillars{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.pillars li{border:1px solid var(--line);background:var(--panel);padding:16px 18px}
+.pillars b{display:block;color:var(--gold);margin-bottom:5px}.pillars span{color:var(--muted);font-size:14px}
+.faq{max-width:780px;display:grid;gap:10px;margin-top:18px}
+.faq details{border:1px solid var(--line);background:var(--panel);padding:14px 18px}
+.faq summary{cursor:pointer;font-weight:700;color:var(--cream)}.faq details[open] summary{color:var(--gold)}
+.faq p{color:var(--muted);line-height:1.9;margin:10px 0 0}
+@media(max-width:800px){.story{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="top">
+  <span>توصيل إلى جميع ولايات الجزائر (69 ولاية) • الدفع عند الاستلام</span>
+  <span>ÉCLAT BEAUTY — الجمال يبدأ من التفاصيل</span>
+</div>
+
+<div class="promo">✦ عطور • عناية • هدايا • أجهزة — مع توصيل إلى 58 ولاية ✦</div>
+<header>
+  <a class="brand" href="#" onclick="showStore();return false;">ÉCLAT BEAUTY<small>BEAUTY • PERFUMES • SKINCARE</small></a>
+  <nav id="mainNav" aria-label="التنقل الرئيسي">
+    <a href="#products" onclick="selectCategory('العطور');closeNav();return false">العطور</a>
+    <a href="#products" onclick="selectCategory('المكياج');closeNav();return false">المكياج</a>
+    <a href="#products" onclick="selectCategory('العناية بالبشرة');closeNav();return false">العناية</a>
+    <a href="#products" onclick="selectCategory('الهدايا');closeNav();return false">الهدايا</a>
+    <a href="#products" onclick="selectCategory('الأطفال');closeNav();return false">الأطفال</a>
+    <a href="#products" onclick="selectCategory('أجهزة كهربائية');closeNav();return false">الأجهزة</a>
+    <a href="#select" onclick="closeNav()">ÉCLAT SELECT</a>
+  </nav>
+  <div class="head-actions">
+    <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة" aria-expanded="false" onclick="toggleNav()">☰</button>
+    <button class="btn" onclick="openCart()" aria-label="فتح سلة التسوق">السلة <span id="cartCount">0</span></button>
+    <button class="btn" onclick="openLogin()">الإدارة</button>
+  </div>
+</header>
+
+<main id="store">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">YOUR BEAUTY, YOUR SIGNATURE</div>
+      <h1>اكتشفي <span>تألّقك</span><br>بلمسة استثنائية</h1>
+      <p>عطور تعبّر عن حضورك، ومستحضرات عناية تضيف إلى روتينك لحظات من الرفاهية. اكتشفي مجموعتنا المختارة بعناية مع توصيل موثوق ودفع عند الاستلام.</p>
+      <a class="btn gold" href="#products">اكتشفي المجموعة</a> <a class="btn" href="#categories">تصفّحي الأقسام</a>
+    </div>
+    <div class="visual" aria-hidden="true"><div class="bottle"></div></div>
+  </section>
+
+  <div class="trust">
+    <div><b>توصيل إلى 58 ولاية</b><span>مع حساب رسوم التوصيل عند الطلب</span></div>
+    <div><b>الدفع عند الاستلام</b><span>لا حاجة لبطاقة بنكية</span></div>
+    <div><b>توثيق مصدر المنتجات</b><span>بيانات العلامة والمنشأ واضحة</span></div>
+    <div><b>تأكيد قبل الشحن</b><span>نراجع طلبك معك أولاً</span></div>
+  </div>
+
+  <section class="section" id="featured">
+    <div class="eyebrow">SEASON PICKS</div>
+    <h2>مختارات الموسم</h2>
+    <div class="products feat" id="featuredGrid"></div>
+  </section>
+
+  <section class="section story" id="story">
+    <div>
+      <div class="eyebrow">OUR PROMISE</div>
+      <h2>نختار بعناية، ونوثّق، ونوصّل بثقة</h2>
+      <p>في ÉCLAT BEAUTY نجمع العطور ومستحضرات العناية والهدايا والأجهزة في مكان واحد، ونعرض العلامة التجارية وبلد المنشأ وحالة التوثيق لكل منتج، لتشتري وأنت مطمئن.</p>
+      <a class="btn gold" href="#products">تسوّقي الآن</a>
+    </div>
+    <ol class="pillars">
+      <li><b>01 — نختار</b><span>منتجات منتقاة من علامات وموردين نثق بهم.</span></li>
+      <li><b>02 — نوثّق</b><span>نبيّن العلامة والمنشأ وحالة التوثيق في صفحة كل منتج.</span></li>
+      <li><b>03 — نوصّل</b><span>توصيل إلى 58 ولاية مع الدفع عند الاستلام.</span></li>
+    </ol>
+  </section>
+
+  <section class="section" id="categories">
+    <div class="eyebrow">CURATED FOR YOU</div>
+    <h2>تسوّقي حسب القسم</h2>
+    <div class="cats">
+      <button class="cat" onclick="selectCategory('العطور')"><b>العطور</b><small>PERFUMES</small></button>
+      <button class="cat" onclick="selectCategory('المكياج')"><b>المكياج</b><small>MAKEUP</small></button>
+      <button class="cat" onclick="selectCategory('العناية بالبشرة')"><b>العناية بالبشرة</b><small>SKINCARE</small></button>
+      <button class="cat" onclick="selectCategory('الهدايا')"><b>الهدايا</b><small>GIFT SETS</small></button>
+      <button class="cat" onclick="selectCategory('الأطفال')"><b>الأطفال</b><small>KIDS</small></button>
+      <button class="cat" onclick="selectCategory('أجهزة كهربائية')"><b>أجهزة كهربائية</b><small>APPLIANCES</small></button>
+    </div>
+  </section>
+
+  <section class="section" id="products">
+    <div class="eyebrow">THE COLLECTION</div>
+    <h2>منتجاتنا</h2>
+    <div class="toolbar">
+      <div class="search-wrap">
+        <input class="search" id="searchInput" type="search" placeholder="ابحثي باسم المنتج أو العلامة التجارية..." aria-label="البحث عن منتج">
+      </div>
+      <select class="sort-select" id="sortSelect" aria-label="ترتيب المنتجات">
+        <option value="default">الترتيب الافتراضي</option>
+        <option value="asc">السعر: من الأقل إلى الأعلى</option>
+        <option value="desc">السعر: من الأعلى إلى الأقل</option>
+      </select>
+      <button type="button" class="pill" id="dzBtn" aria-pressed="false" onclick="toggleDz()">🇩🇿 صنع في الجزائر</button>
+    </div>
+    <div class="pills" id="categoryPills" role="group" aria-label="تصفية حسب القسم"></div>
+    <div class="products" id="productGrid"></div>
+  </section>
+
+  <section class="section" id="select" style="background:#1b1713">
+    <div class="eyebrow">ÉCLAT SELECT</div>
+    <h2>اختيارات تستحق الاكتشاف</h2>
+    <p style="color:var(--muted);line-height:2;max-width:760px">مجموعة منتقاة من منتجاتنا الخاصة والعلامات التجارية التي نثق بها. نعرض بيانات العلامة التجارية والمنشأ بوضوح، مع توثيق الأصالة حسب مستندات المورد.</p>
+  </section>
+  <section class="section" id="faq">
+    <div class="eyebrow">FAQ</div>
+    <h2>الأسئلة الشائعة</h2>
+    <div class="faq">
+      <details><summary>كيف أطلب؟</summary><p>أضيفي المنتجات إلى السلة، ثم أدخلي بيانات التوصيل. نراجع الطلب معك قبل الشحن.</p></details>
+      <details><summary>كيف أدفع؟</summary><p>الدفع عند الاستلام حالياً، ولا حاجة لبطاقة بنكية.</p></details>
+      <details><summary>كم تبلغ رسوم التوصيل؟</summary><p>تُحسب عند إتمام الطلب حسب الولاية.</p></details>
+      <details><summary>هل المنتجات أصلية؟</summary><p>نعرض في صفحة كل منتج العلامة وبلد المنشأ وحالة التوثيق، لتعرفي مصدره قبل الشراء.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer id="storeFooter">
+  <div class="brand">ÉCLAT BEAUTY</div>
+  <div class="ft-col"><b>تسوّقي</b><a href="#categories">الأقسام</a><a href="#products">كل المنتجات</a><a href="#select">ÉCLAT SELECT</a></div>
+  <div class="ft-col"><b>الخدمة</b><a href="#faq">الأسئلة الشائعة</a><a href="#faq">التوصيل والدفع</a><a href="#story">من نحن</a></div>
+  <div class="ft-bottom"><span class="badge ok">دفع آمن عند الاستلام</span><br><br>© 2026 ÉCLAT BEAUTY • نسخة تجريبية</div>
+</footer>
+<button id="toTop" aria-label="العودة إلى الأعلى" onclick="scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<section id="admin" aria-label="لوحة الإدارة">
+  <div class="admin-head">
+    <div>
+      <div class="eyebrow">PRIVATE WORKSPACE</div>
+      <h2 style="font:30px Georgia;margin:8px 0">لوحة إدارة ÉCLAT BEAUTY</h2>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button class="btn muted small" onclick="resetDemoData()">إعادة ضبط بيانات التجربة</button>
+      <button class="btn" onclick="showStore()">العودة إلى المتجر</button>
+    </div>
+  </div>
+  <div class="notice">
+    <b>تنبيه أمني وتقني:</b> هذه لوحة تجريبية محلية تحفظ التعديلات والصور المضغوطة داخل متصفحك فقط عبر <code>localStorage</code>. لا يوجد خادم أو تحقق أمني حقيقي؛ لا تستخدمها لحفظ بيانات زبائن حقيقية أو كلمات مرور.
+  </div>
+  <div class="admin-layout">
+    <aside class="side">
+      <button class="active" onclick="tab('dashboard',this)">نظرة عامة</button>
+      <button onclick="tab('productsAdmin',this)">المنتجات والمخزون</button>
+      <button onclick="tab('ordersAdmin',this)">الطلبات (<span id="ordersBadge">0</span>)</button>
+      <button onclick="tab('brandsAdmin',this)">العلامات التجارية</button>
+      <button onclick="tab('settingsAdmin',this)">إعدادات المتجر</button>
+    </aside>
+    <div class="workspace">
+      <div id="dashboard" class="pane">
+        <div class="stats">
+          <div class="stat"><small>عدد المنتجات</small><strong id="statProducts">0</strong></div>
+          <div class="stat"><small>الطلبات التجريبية</small><strong id="statOrders">0</strong></div>
+          <div class="stat"><small>قيمة المخزون</small><strong id="statStock">0</strong></div>
+          <div class="stat"><small>منتجات منخفضة المخزون (≤ 3)</small><strong id="statLow">0</strong></div>
+        </div>
+        <div class="panel">
+          <h3>ملخص العمل</h3>
+          <p style="color:var(--muted);line-height:2">يمكنك الآن إضافة منتجاتك بصور حقيقية ملتقطة بالكاميرا أو مخزنة في جهازك، وتعديلها في أي وقت. كل التغييرات والطلبات التجريبية تُحفظ تلقائياً في هذا المتصفح.</p>
+        </div>
+      </div>
+
+      <div id="productsAdmin" class="pane hidden">
+        <div class="panel">
+          <h3 id="formTitle">إضافة منتج جديد</h3>
+          <form id="productForm" class="formgrid">
+            <input type="hidden" id="editId">
+            <div class="field"><label for="pname">اسم المنتج</label><input id="pname" required></div>
+            <div class="field"><label for="pprice">السعر بالدينار الجزائري</label><input id="pprice" type="number" min="0" required></div>
+            <div class="field"><label for="pcat">التصنيف</label><select id="pcat"><option>العطور</option><option>المكياج</option><option>العناية بالبشرة</option><option>الهدايا</option><option>الأطفال</option><option>أجهزة كهربائية</option></select></div>
+            <div class="field"><label for="pbrand">العلامة التجارية</label><input id="pbrand" placeholder="مثال: Exclusive Collection"></div>
+            <div class="field"><label for="ptype">نوع الملكية</label><select id="ptype"><option value="brand">علامة تجارية معروفة</option><option value="own">علامتي الخاصة — Exclusive Collection</option><option value="select">اختيار ÉCLAT SELECT</option></select></div>
+            <div class="field"><label for="porigin">بلد المنشأ</label><input id="porigin" placeholder="مثال: الجزائر أو فرنسا"></div>
+            <div class="field"><label for="pstock">الكمية في المخزون</label><input id="pstock" type="number" min="0" value="1" required></div>
+            <div class="field"><label for="pauth">حالة الأصالة / التوثيق</label><select id="pauth"><option>لم يتم التحقق بعد</option><option>تم التحقق من مستندات المورد</option><option>منتج بعلامتي الخاصة</option></select></div>
+
+            <div class="field full">
+              <label>صورة المنتج (اختيار من الجهاز أو التقاط بالكاميرا)</label>
+              <input id="pimg" type="hidden">
+              <div class="upload-actions">
+                <label class="upload-btn" for="pimgFile">📁 اختيار صورة من جهازي</label>
+                <input id="pimgFile" type="file" accept="image/*" hidden>
+
+                <label class="upload-btn" for="pimgCam">📷 التقاط صورة بالكاميرا</label>
+                <input id="pimgCam" type="file" accept="image/*" capture="environment" hidden>
+
+                <button type="button" class="btn small danger hidden" id="clearImgBtn" onclick="clearProductImage()">إزالة الصورة</button>
+              </div>
+              <div id="imgPreviewBox" class="img-preview-box">
+                <img id="imgPreview" alt="معاينة صورة المنتج">
+                <div>
+                  <div style="color:var(--gold);font-size:13px;font-weight:600">تم تجهيز الصورة بنجاح</div>
+                  <small style="color:var(--muted)">تم تصغيرها وضغطها تلقائياً لتعمل بسلاسة داخل المتصفح.</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="field full"><label for="pdesc">وصف مختصر / الحجم / المكونات</label><textarea id="pdesc" rows="2" placeholder="مثال: ماء عطر 100 مل، نفحات الفانيليا والعنبر..."></textarea></div>
+            <div class="field full" style="display:flex;gap:8px;flex-wrap:wrap">
+              <button class="btn gold" type="submit" id="saveProdBtn">إضافة المنتج إلى المتجر</button>
+              <button class="btn muted hidden" type="button" id="cancelEditBtn" onclick="cancelEdit()">إلغاء التعديل</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="panel">
+          <h3>قائمة المنتجات</h3>
+          <div class="tablewrap">
+            <table>
+              <thead><tr><th>الصورة</th><th>المنتج</th><th>العلامة</th><th>التصنيف</th><th>السعر</th><th>المخزون</th><th>الأصالة</th><th>الإجراءات</th></tr></thead>
+              <tbody id="adminProducts"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div id="ordersAdmin" class="pane hidden">
+        <div class="panel">
+          <h3>إدارة الطلبات التجريبية</h3>
+          <div class="tablewrap" id="orderListWrap"></div>
+        </div>
+      </div>
+
+      <div id="brandsAdmin" class="pane hidden">
+        <div class="panel">
+          <h3>هيكل العلامات التجارية</h3>
+          <div class="tablewrap">
+            <table>
+              <thead><tr><th>الاسم</th><th>النوع</th><th>طريقة العرض</th></tr></thead>
+              <tbody>
+                <tr><td>ÉCLAT SELECT</td><td>مجموعة مختارة</td><td>قسم تحريري مميز</td></tr>
+                <tr><td>Exclusive Collection</td><td>علامتك الخاصة المؤقتة</td><td>قابلة لإعادة التسمية لاحقاً</td></tr>
+                <tr><td>العلامات العالمية</td><td>علامات الموردين</td><td>حسب العلامة والمنتج</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div id="settingsAdmin" class="pane hidden">
+        <div class="panel">
+          <h3>إعدادات المتجر</h3>
+          <div class="formgrid">
+            <div class="field"><label>نطاق التوصيل</label><input value="69 ولاية (الحجز حالياً برموز 58 ولاية أم لدى شركات التوصيل)" disabled></div>
+            <div class="field"><label>طريقة الدفع الحالية</label><input value="الدفع عند الاستلام (COD)" disabled></div>
+            <div class="field"><label>الدفع الإلكتروني</label><input value="غير مربوط — يتطلب بوابة مثل Chargily Pay أو SATIM" disabled></div>
+            <div class="field"><label>الامتثال القانوني</label><input value="رمز CNRC: 607074 • نطاق .com.dz • استضافة محلية" disabled></div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>تغيير رمز الإدارة</h3>
+          <div class="formgrid">
+            <div class="field"><label for="pinCur">الرمز الحالي</label><input id="pinCur" type="password" autocomplete="off"></div>
+            <div class="field"><label for="pinNew">الرمز الجديد (4 أحرف أو أرقام على الأقل)</label><input id="pinNew" type="password" autocomplete="off"></div>
+            <div class="field"><label for="pinConf">تأكيد الرمز الجديد</label><input id="pinConf" type="password" autocomplete="off"></div>
+            <div class="field" style="align-self:end"><button class="btn gold" type="button" onclick="changePin()">حفظ الرمز الجديد</button></div>
+          </div>
+          <p style="color:var(--muted);font-size:12px;line-height:1.8">الرمز يُحفظ على هذا الجهاز وهذا المتصفح فقط، وهو حماية بسيطة للنسخة التجريبية وليس أماناً حقيقياً. إن نسيته فامسح بيانات الموقع من إعدادات المتصفح ليعود الرمز 1234.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Login Modal -->
+<div class="overlay" id="loginOverlay" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+  <div class="modal">
+    <div class="modal-head">
+      <h2 id="loginTitle">دخول الإدارة التجريبية</h2>
+      <button class="btn small muted" onclick="hide('loginOverlay')">إغلاق</button>
+    </div>
+    <p style="color:var(--muted);font-size:13px">للعرض فقط؛ لا يوجد تحقق أمني حقيقي في هذه النسخة المحلية.</p>
+    <label for="demoPin">رمز الدخول</label>
+    <p id="pinHint" style="color:var(--muted);font-size:12px;margin:4px 0">الرمز الافتراضي: 1234 (غيّره من الإعدادات)</p>
+    <input id="demoPin" type="password" placeholder="رمز الدخول" onkeydown="if(event.key==='Enter')login()">
+    <button class="btn gold" style="width:100%" onclick="login()">فتح لوحة العرض</button>
+  </div>
+</div>
+
+<!-- Product Detail Modal -->
+<div class="overlay" id="detailOverlay" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+  <div class="modal">
+    <div class="modal-head">
+      <h2 id="detailTitle">تفاصيل المنتج</h2>
+      <button class="btn small muted" onclick="hide('detailOverlay')">إغلاق</button>
+    </div>
+    <div id="detailBody"></div>
+  </div>
+</div>
+
+<!-- Cart & COD Checkout Modal -->
+<div class="overlay" id="cartOverlay" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+  <div class="modal">
+    <div class="modal-head">
+      <h2 id="cartTitle">سلة التسوق وإتمام الطلب</h2>
+      <button class="btn small muted" onclick="hide('cartOverlay')">إغلاق</button>
+    </div>
+    <div id="cartItems"></div>
+    <div id="checkoutSection" class="hidden">
+      <div class="summary-box">
+        <div><span>مجموع المنتجات:</span><span id="cartSubtotal">0 دج</span></div>
+        <div><span>تكلفة التوصيل (تقديرية):</span><span id="cartDelivery">0 دج</span></div>
+        <div class="total"><span>الإجمالي عند الاستلام:</span><span id="cartTotal">0 دج</span></div>
+      </div>
+      <h3 style="color:var(--gold);margin:14px 0 8px;font-size:16px">بيانات التوصيل (الدفع عند الاستلام)</h3>
+      <form id="checkoutForm">
+        <label for="cName">الاسم واللقب</label>
+        <input id="cName" required placeholder="مثال: أميرة بن علي">
+        <label for="cPhone">رقم الهاتف الجزائري (10 أرقام)</label>
+        <input id="cPhone" type="tel" required placeholder="05 / 06 / 07..." pattern="^0[567][0-9]{8}$">
+        <div class="formgrid">
+          <div class="field">
+            <label for="cWilaya">الولاية (قائمة شركات التوصيل الـ 58)</label>
+            <select id="cWilaya" required onchange="updateCartTotals()"></select>
+          </div>
+          <div class="field">
+            <label for="cType">طريقة التوصيل</label>
+            <select id="cType" onchange="updateCartTotals()">
+              <option value="home">توصيل إلى المنزل</option>
+              <option value="stopdesk">استلام من مكتب التوصيل (Stop-Desk)</option>
+            </select>
+          </div>
+        </div>
+        <label for="cCommune">البلدية والمَعلم القريب</label>
+        <input id="cCommune" required placeholder="مثال: بئر مراد رايس — قرب البريد">
+        <p style="font-size:11px;color:var(--muted);margin:2px 0 10px">ملاحظة: إذا كنت من إحدى الولايات الـ 11 المستحدثة، اختاري الولاية الأم واذكري بلديتك بوضوح.</p>
+        <button class="btn gold" type="submit" style="width:100%">تأكيد الطلب التجريبي (الدفع عند الاستلام)</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const DEFAULT_PRODUCTS = [
+  {id:1,name:"عطر Éclat Élégance",brand:"Exclusive Collection",cat:"العطور",type:"own",origin:"الجزائر",price:4800,stock:12,auth:"منتج بعلامتي الخاصة",img:"",desc:"ماء عطر بلمسة دافئة وأنيقة تدوم طويلاً، مناسب للاستخدام اليومي والمناسبات."},
+  {id:2,name:"كريم ترطيب فاخر",brand:"ÉCLAT SELECT",cat:"العناية بالبشرة",type:"select",origin:"الجزائر",price:2600,stock:8,auth:"لم يتم التحقق بعد",img:"",desc:"تركيبة مرطبة خفيفة تمنح البشرة نعومة وإشراقة متوازنة."},
+  {id:3,name:"عطر Rose Mystique",brand:"علامة تجريبية",cat:"العطور",type:"brand",origin:"غير محدد",price:5200,stock:5,auth:"لم يتم التحقق بعد",img:"",desc:"مزيج زهري شرقي ناعم بطابع فاخر وحضور متميز."},
+  {id:4,name:"مجموعة العناية اليومية",brand:"ÉCLAT SELECT",cat:"الهدايا",type:"select",origin:"غير محدد",price:3900,stock:2,auth:"لم يتم التحقق بعد",img:"",desc:"طقم هدايا متكامل في علبة أنيقة مناسب للإهداء في مختلف المناسبات."},
+  {id:5,name:"لوشن أطفال لطيف",brand:"ÉCLAT SELECT",cat:"الأطفال",type:"select",origin:"الجزائر",price:1800,stock:6,auth:"لم يتم التحقق بعد",img:"",desc:"لوشن مرطب بتركيبة لطيفة للعناية اليومية بالأطفال. منتج تجريبي يمكن تعديله."},
+  {id:6,name:"طقم عناية للأطفال",brand:"Exclusive Collection",cat:"الأطفال",type:"own",origin:"الجزائر",price:3200,stock:4,auth:"منتج بعلامتي الخاصة",img:"",desc:"طقم عناية في علبة أنيقة مناسب للإهداء. منتج تجريبي يمكن تعديله."},
+  {id:7,name:"مجفف شعر احترافي",brand:"علامة تجريبية",cat:"أجهزة كهربائية",type:"brand",origin:"غير محدد",price:6500,stock:5,auth:"لم يتم التحقق بعد",img:"",desc:"مجفف شعر بقوة عالية وعدة درجات حرارة وسرعات. منتج تجريبي يمكن تعديله."},
+  {id:8,name:"مكواة شعر سيراميك",brand:"علامة تجريبية",cat:"أجهزة كهربائية",type:"brand",origin:"غير محدد",price:5200,stock:4,auth:"لم يتم التحقق بعد",img:"",desc:"مكواة بألواح سيراميك وتحكم بالحرارة لتمليس سريع. منتج تجريبي يمكن تعديله."}
+];
+
+const WILAYAS = [
+  "01 أدرار","02 الشلف","03 الأغواط","04 أم البواقي","05 باتنة","06 بجاية","07 بسكرة","08 بشار",
+  "09 البليدة","10 البويرة","11 تمنراست","12 تبسة","13 تلمسان","14 تيارت","15 تيزي وزو","16 الجزائر",
+  "17 الجلفة","18 جيجل","19 سطيف","20 سعيدة","21 سكيكدة","22 سيدي بلعباس","23 عنابة","24 قالمة",
+  "25 قسنطينة","26 المدية","27 مستغانم","28 المسيلة","29 معسكر","30 ورقلة","31 وهران","32 البيض",
+  "33 إليزي","34 برج بوعريريج","35 بومرداس","36 الطارف","37 تندوف","38 تيسمسيلت","39 الوادي","40 خنشلة",
+  "41 سوق أهراس","42 تيبازة","43 ميلة","44 عين الدفلى","45 النعامة","46 عين تموشنت","47 غرداية","48 غليزان",
+  "49 تيميمون","50 برج باجي مختار","51 أولاد جلال","52 بني عباس","53 عين صالح","54 عين قزام","55 تقرت","56 جانت","57 المغير","58 المنيعة"
+];
+const SOUTH_CODES = new Set(["01","08","11","30","32","33","37","39","45","47","49","50","52","53","54","55","56","57","58"]);
+const ORDER_STATUSES = ["جديد","قيد التأكيد","مؤكد","مشحون","مُسلَّم","مرتجع"];
+const CATEGORIES = ["الكل","العطور","المكياج","العناية بالبشرة","الهدايا","الأطفال","أجهزة كهربائية"];
+
+const STORAGE_KEYS = {
+  products: "eclat_products_v4",
+  cart: "eclat_cart_v4",
+  orders: "eclat_orders_v4"
+};
+
+function clone(obj){
+  return JSON.parse(JSON.stringify(obj));
+}
+
+function loadJSON(key, fallback){
+  try{
+    const raw = localStorage.getItem(key);
+    return raw ? JSON.parse(raw) : clone(fallback);
+  }catch{
+    return clone(fallback);
+  }
+}
+
+let products = loadJSON(STORAGE_KEYS.products, DEFAULT_PRODUCTS);
+let cart = loadJSON(STORAGE_KEYS.cart, []);
+let orders = loadJSON(STORAGE_KEYS.orders, []);
+let activeCat = "الكل";
+
+function saveAll(){
+  try{
+    localStorage.setItem(STORAGE_KEYS.products, JSON.stringify(products));
+    localStorage.setItem(STORAGE_KEYS.cart, JSON.stringify(cart));
+    localStorage.setItem(STORAGE_KEYS.orders, JSON.stringify(orders));
+    return true;
+  }catch(err){
+    toast("امتلأت مساحة الحفظ المؤقت في المتصفح بسبب حجم الصور — احذف بعض المنتجات أو قلّل الصور.");
+    return false;
+  }
+}
+
+const fmt = n => Number(n || 0).toLocaleString("fr-FR") + " دج";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeImg = src => {
+  if(!src) return "";
+  const s = String(src).trim();
+  if(s.startsWith("data:image/") || s.startsWith("https://") || s.startsWith("http://")) return s;
+  return "";
+};
+
+function renderProductMedia(p, big=false){
+  const src = safeImg(p.img);
+  if(src){
+    return `<img src="${esc(src)}" alt="${esc(p.name)}" loading="lazy" onerror="this.remove()">`;
+  }
+  return `<div class="shape ${p.cat.includes("العناية") ? "cream" : ""}" ${big ? 'style="transform:scale(1.2)"' : ''}></div>`;
+}
+
+function compressAndSetImage(file){
+  if(!file) return;
+  if(!file.type.startsWith("image/")){
+    toast("يرجى اختيار ملف صورة فقط");
+    return;
+  }
+  const reader = new FileReader();
+  reader.onload = e => {
+    const img = new Image();
+    img.onload = () => {
+      const maxSize = 600;
+      let w = img.width, h = img.height;
+      if(w > h && w > maxSize){
+        h = Math.round(h * maxSize / w);
+        w = maxSize;
+      }else if(h >= w && h > maxSize){
+        w = Math.round(w * maxSize / h);
+        h = maxSize;
+      }
+      const canvas = document.createElement("canvas");
+      canvas.width = w;
+      canvas.height = h;
+      const ctx = canvas.getContext("2d");
+      ctx.drawImage(img, 0, 0, w, h);
+      const dataUrl = canvas.toDataURL("image/jpeg", 0.72);
+      setImagePreview(dataUrl);
+      toast("تم تحميل الصورة وضغطها بنجاح");
+    };
+    img.onerror = () => toast("تعذّر قراءة الصورة، جرّب صورة أخرى");
+    img.src = e.target.result;
+  };
+  reader.readAsDataURL(file);
+}
+
+function setImagePreview(dataUrl){
+  const valid = safeImg(dataUrl);
+  document.getElementById("pimg").value = valid;
+  const box = document.getElementById("imgPreviewBox");
+  const prev = document.getElementById("imgPreview");
+  const clearBtn = document.getElementById("clearImgBtn");
+  if(valid){
+    prev.src = valid;
+    box.style.display = "flex";
+    clearBtn.classList.remove("hidden");
+  }else{
+    prev.src = "";
+    box.style.display = "none";
+    clearBtn.classList.add("hidden");
+  }
+}
+
+function clearProductImage(){
+  document.getElementById("pimgFile").value = "";
+  document.getElementById("pimgCam").value = "";
+  setImagePreview("");
+}
+
+function renderPills(){
+  document.getElementById("categoryPills").innerHTML = CATEGORIES.map(c =>
+    `<button type="button" class="pill ${activeCat===c?'active':''}" onclick="selectCategory('${c}')">${esc(c)}</button>`
+  ).join("");
+}
+
+function selectCategory(cat){
+  activeCat = cat;
+  renderPills();
+  renderStore();
+  document.getElementById("products").scrollIntoView({behavior:"smooth"});
+}
+
+function productCard(p){ return `
+    <article class="product">
+      <div class="photo" onclick="openDetail(${p.id})" title="عرض التفاصيل">${renderProductMedia(p)}</div>
+      <div class="info">
+        <small>${esc(p.brand)}</small>
+        <h3 onclick="openDetail(${p.id})">${esc(p.name)}</h3>
+        <div class="price">${fmt(p.price)}</div>
+        <div class="meta">
+          <span>${esc(p.cat)}</span>${isDz(p)?'<span class="badge dz">🇩🇿 صنع في الجزائر</span>':''}
+          <span class="badge ${p.stock===0?'low':p.stock<=3?'warn':'ok'}">${p.stock===0?'نفد المخزون':p.stock<=3?'باقي '+p.stock:'متوفر'}</span>
+        </div>
+        <div class="card-actions">
+          <button class="btn" onclick="addCart(${p.id})" ${p.stock<1?'disabled style="opacity:.5;cursor:not-allowed"':''}>أضف للسلة</button>
+          <button class="btn muted small" onclick="openDetail(${p.id})" aria-label="تفاصيل ${esc(p.name)}">تفاصيل</button>
+        </div>
+      </div>
+    </article>`; }
+function renderFeatured(){
+  const el = document.getElementById("featuredGrid");
+  if(el) el.innerHTML = products.filter(p => p.stock > 0).slice(0,3).map(productCard).join("");
+}
+let onlyDz = false;
+const isDz = p => String(p.origin || "").includes("الجزائر");
+function toggleDz(){
+  onlyDz = !onlyDz;
+  const b = document.getElementById("dzBtn");
+  b.classList.toggle("active", onlyDz);
+  b.setAttribute("aria-pressed", onlyDz);
+  renderStore();
+}
+function renderStore(){
+  const q = (document.getElementById("searchInput").value || "").trim().toLowerCase();
+  const sort = document.getElementById("sortSelect").value;
+  let list = products.filter(p => {
+    const matchCat = activeCat === "الكل" || p.cat === activeCat;
+    const matchQ = !q || p.name.toLowerCase().includes(q) || p.brand.toLowerCase().includes(q) || p.cat.toLowerCase().includes(q);
+    return matchCat && matchQ && (!onlyDz || isDz(p));
+  });
+  if(sort === "asc") list.sort((a,b) => a.price - b.price);
+  if(sort === "desc") list.sort((a,b) => b.price - a.price);
+
+  const grid = document.getElementById("productGrid");
+  if(!list.length){
+    grid.innerHTML = `<div class="empty">لا توجد منتجات مطابقة لبحثك حالياً.</div>`;
+    return;
+  }
+  grid.innerHTML = list.map(productCard).join("");
+}
+
+const _rs = renderStore;
+renderStore = function(){ _rs(); renderFeatured(); };
+function openDetail(id){
+  const p = products.find(x => x.id === id);
+  if(!p) return;
+  const authClass = p.auth.includes("تم التحقق") || p.auth.includes("الخاصة") ? "ok" : "warn";
+  document.getElementById("detailTitle").textContent = p.name;
+  document.getElementById("detailBody").innerHTML = `
+    <div class="detail-grid">
+      <div class="detail-photo">${renderProductMedia(p, true)}</div>
+      <div>
+        <div style="color:var(--gold);font-size:13px">${esc(p.brand)}</div>
+        <div style="font-size:24px;color:var(--gold);font-weight:700;margin:6px 0">${fmt(p.price)}</div>
+        <div class="detail-list">
+          <div><b>القسم:</b> ${esc(p.cat)}</div>
+          <div><b>بلد المنشأ:</b> ${esc(p.origin || "غير محدد")}</div>
+          <div><b>المخزون:</b> ${p.stock} قطعة</div>
+          <div><b>التوثيق:</b> <span class="badge ${authClass}">${esc(p.auth)}</span></div>
+        </div>
+        <p style="color:#d7cbb9;font-size:13px;line-height:1.8">${esc(p.desc || "لا يوجد وصف إضافي لهذا المنتج بعد.")}</p>
+        <button class="btn gold" style="width:100%" onclick="addCart(${p.id});hide('detailOverlay')" ${p.stock<1?'disabled':''}>${p.stock<1?'غير متوفر حالياً':'أضف إلى السلة'}</button>
+      </div>
+    </div>`;
+  document.getElementById("detailOverlay").style.display = "flex";
+}
+
+function syncCartBadge(){
+  cart = cart.filter(x => {
+    const p = products.find(prod => prod.id === x.id);
+    if(!p || p.stock < 1) return false;
+    if(x.qty > p.stock) x.qty = p.stock;
+    return x.qty > 0;
+  });
+  document.getElementById("cartCount").textContent = cart.reduce((a,x) => a + x.qty, 0);
+  saveAll();
+}
+
+function addCart(id){
+  const p = products.find(x => x.id === id);
+  if(!p || p.stock < 1){ toast("المنتج غير متوفر حالياً"); return; }
+  const item = cart.find(x => x.id === id);
+  if(item){
+    if(item.qty >= p.stock){ toast("الكمية المطلوبة تتجاوز المخزون"); return; }
+    item.qty++;
+  }else{
+    cart.push({id, qty:1});
+  }
+  syncCartBadge();
+  toast("تمت الإضافة إلى السلة");
+}
+
+function changeQty(id, delta){
+  const p = products.find(x => x.id === id);
+  const item = cart.find(x => x.id === id);
+  if(!p || !item) return;
+  const next = item.qty + delta;
+  if(next <= 0){
+    cart = cart.filter(x => x.id !== id);
+  }else if(next > p.stock){
+    toast("تجاوزت الكمية المتوفرة في المخزون");
+    return;
+  }else{
+    item.qty = next;
+  }
+  syncCartBadge();
+  renderCart();
+}
+
+function removeFromCart(id){
+  cart = cart.filter(x => x.id !== id);
+  syncCartBadge();
+  renderCart();
+}
+
+function calcDelivery(){
+  const wilaya = document.getElementById("cWilaya").value || "16 الجزائر";
+  const code = wilaya.slice(0,2);
+  const type = document.getElementById("cType").value || "home";
+  const baseHome = SOUTH_CODES.has(code) ? 900 : (code === "16" ? 400 : 600);
+  return type === "stopdesk" ? Math.max(300, baseHome - 200) : baseHome;
+}
+
+function renderCart(){
+  syncCartBadge();
+  const container = document.getElementById("cartItems");
+  const checkoutSec = document.getElementById("checkoutSection");
+  if(!cart.length){
+    container.innerHTML = `<p style="color:var(--muted);text-align:center;padding:20px 0">سلة التسوق فارغة حالياً.</p>`;
+    checkoutSec.classList.add("hidden");
+    return;
+  }
+  container.innerHTML = cart.map(x => {
+    const p = products.find(prod => prod.id === x.id);
+    return `
+      <div class="cart-row">
+        <div>
+          <b style="font-size:14px">${esc(p.name)}</b>
+          <div style="font-size:12px;color:var(--gold)">${fmt(p.price)} × ${x.qty} = ${fmt(p.price * x.qty)}</div>
+        </div>
+        <div class="qty-ctrl">
+          <button type="button" class="btn small muted" onclick="changeQty(${p.id},-1)" aria-label="إنقاص الكمية">−</button>
+          <span style="min-width:20px;text-align:center">${x.qty}</span>
+          <button type="button" class="btn small muted" onclick="changeQty(${p.id},1)" aria-label="زيادة الكمية">+</button>
+          <button type="button" class="btn small danger" onclick="removeFromCart(${p.id})" aria-label="حذف من السلة">×</button>
+        </div>
+      </div>`;
+  }).join("");
+  checkoutSec.classList.remove("hidden");
+  updateCartTotals();
+}
+
+function updateCartTotals(){
+  const subtotal = cart.reduce((a,x) => {
+    const p = products.find(prod => prod.id === x.id);
+    return a + (p ? p.price * x.qty : 0);
+  }, 0);
+  const delivery = cart.length ? calcDelivery() : 0;
+  document.getElementById("cartSubtotal").textContent = fmt(subtotal);
+  document.getElementById("cartDelivery").textContent = fmt(delivery);
+  document.getElementById("cartTotal").textContent = fmt(subtotal + delivery);
+}
+
+function openCart(){
+  renderCart();
+  document.getElementById("cartOverlay").style.display = "flex";
+}
+
+document.getElementById("checkoutForm").addEventListener("submit", e => {
+  e.preventDefault();
+  if(!cart.length){ toast("السلة فارغة"); return; }
+  const name = document.getElementById("cName").value.trim();
+  const phone = document.getElementById("cPhone").value.trim();
+  const wilaya = document.getElementById("cWilaya").value;
+  const type = document.getElementById("cType").value;
+  const commune = document.getElementById("cCommune").value.trim();
+  if(!/^0[567]\d{8}$/.test(phone)){
+    toast("يرجى إدخال رقم هاتف جزائري صحيح (10 أرقام)");
+    return;
+  }
+  const items = cart.map(x => {
+    const p = products.find(prod => prod.id === x.id);
+    return {id:p.id, name:p.name, qty:x.qty, price:p.price};
+  });
+  const subtotal = items.reduce((a,i) => a + i.price * i.qty, 0);
+  const delivery = calcDelivery();
+  items.forEach(i => {
+    const prod = products.find(p => p.id === i.id);
+    if(prod) prod.stock = Math.max(0, prod.stock - i.qty);
+  });
+  orders.unshift({
+    id:"ECL-" + String(Date.now()).slice(-5),
+    date:new Date().toLocaleDateString("ar-DZ"),
+    customer:name,
+    phone,
+    wilaya,
+    commune,
+    deliveryType:type === "stopdesk" ? "مكتب التوصيل" : "توصيل للمنزل",
+    items,
+    subtotal,
+    delivery,
+    total:subtotal + delivery,
+    status:"جديد"
+  });
+  cart = [];
+  e.target.reset();
+  saveAll();
+  syncCartBadge();
+  renderStore();
+  refreshAdmin();
+  hide("cartOverlay");
+  toast("تم تسجيل الطلب التجريبي بنجاح (جاهز في لوحة الإدارة)");
+});
+
+function hide(id){ document.getElementById(id).style.display = "none"; }
+function openLogin(){ document.getElementById("loginOverlay").style.display = "flex"; }
+const PIN_KEY = "eclat_admin_pin_v4";
+async function sha(t){
+  try{
+    const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode("eclat:"+t));
+    return Array.from(new Uint8Array(b)).map(x=>x.toString(16).padStart(2,"0")).join("");
+  }catch(e){ return "p:"+t; }
+}
+function getPinHash(){ try{ return localStorage.getItem(PIN_KEY); }catch(e){ return null; } }
+async function pinOk(v){ const h = getPinHash(); return h ? (await sha(v)) === h : v === "1234"; }
+function updatePinHint(){ const el = document.getElementById("pinHint"); if(el) el.style.display = getPinHash() ? "none" : "block"; }
+async function login(){
+  const inp = document.getElementById("demoPin");
+  if(!(await pinOk(inp.value))){ toast("رمز الدخول غير صحيح"); return; }
+  inp.value = "";
+  hide("loginOverlay");
+  document.getElementById("store").style.display = "none";
+  document.getElementById("storeFooter").style.display = "none";
+  document.getElementById("admin").style.display = "block";
+  refreshAdmin();
+  window.scrollTo(0,0);
+}
+async function changePin(){
+  const g = id => document.getElementById(id).value;
+  const cur = g("pinCur"), n = g("pinNew"), c = g("pinConf");
+  if(!(await pinOk(cur))){ toast("الرمز الحالي غير صحيح"); return; }
+  if(n.length < 4){ toast("الرمز الجديد قصير: 4 أحرف على الأقل"); return; }
+  if(n === "1234"){ toast("اختر رمزاً مختلفاً عن الرمز الافتراضي"); return; }
+  if(n !== c){ toast("تأكيد الرمز غير مطابق"); return; }
+  try{ localStorage.setItem(PIN_KEY, await sha(n)); }catch(e){ toast("تعذّر حفظ الرمز على هذا المتصفح"); return; }
+  ["pinCur","pinNew","pinConf"].forEach(i => document.getElementById(i).value = "");
+  updatePinHint();
+  toast("تم تغيير رمز الإدارة");
+}
+document.addEventListener("DOMContentLoaded", updatePinHint);
+renderFeatured();
+(function(){
+  try{
+    const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), {threshold:.08});
+    document.querySelectorAll("#store .section").forEach(el => { el.classList.add("rv"); io.observe(el); });
+  }catch(e){}
+  const b = document.getElementById("toTop");
+  if(b) addEventListener("scroll", () => b.classList.toggle("show", scrollY > 700), {passive:true});
+})();
+function showStore(){
+  document.getElementById("admin").style.display = "none";
+  document.getElementById("store").style.display = "block";
+  document.getElementById("storeFooter").style.display = "flex";
+  renderStore();
+  window.scrollTo(0,0);
+}
+function tab(id, btn){
+  document.querySelectorAll(".pane").forEach(x => x.classList.add("hidden"));
+  document.getElementById(id).classList.remove("hidden");
+  document.querySelectorAll(".side button").forEach(x => x.classList.remove("active"));
+  btn.classList.add("active");
+}
+function toggleNav(){
+  const nav = document.getElementById("mainNav");
+  const open = nav.classList.toggle("open");
+  document.getElementById("menuBtn").setAttribute("aria-expanded", String(open));
+}
+function closeNav(){
+  document.getElementById("mainNav").classList.remove("open");
+  document.getElementById("menuBtn").setAttribute("aria-expanded", "false");
+}
+
+function refreshAdmin(){
+  document.getElementById("statProducts").textContent = products.length;
+  document.getElementById("statOrders").textContent = orders.length;
+  document.getElementById("ordersBadge").textContent = orders.length;
+  document.getElementById("statStock").textContent = fmt(products.reduce((a,p) => a + p.price * p.stock, 0));
+  document.getElementById("statLow").textContent = products.filter(p => p.stock <= 3).length;
+
+  document.getElementById("adminProducts").innerHTML = products.map(p => {
+    const src = safeImg(p.img);
+    const thumb = src
+      ? `<img class="thumb" src="${esc(src)}" alt="${esc(p.name)}">`
+      : `<div class="thumb-placeholder">بدون</div>`;
+    return `
+      <tr>
+        <td>${thumb}</td>
+        <td>${esc(p.name)}</td>
+        <td>${esc(p.brand)}</td>
+        <td>${esc(p.cat)}</td>
+        <td>${fmt(p.price)}</td>
+        <td><span class="badge ${p.stock===0?'low':p.stock<=3?'warn':'ok'}">${p.stock}</span></td>
+        <td style="font-size:11px;color:var(--muted)">${esc(p.auth)}</td>
+        <td style="white-space:nowrap">
+          <button class="btn small" onclick="editProduct(${p.id})">تعديل</button>
+          <button class="btn small danger" onclick="delProduct(${p.id})">حذف</button>
+        </td>
+      </tr>`;
+  }).join("");
+
+  const orderWrap = document.getElementById("orderListWrap");
+  if(!orders.length){
+    orderWrap.innerHTML = `<p style="color:var(--muted)">لا توجد طلبات تجريبية بعد. يمكنك إرسال طلب من سلة المتجر لاختبار هذا القسم.</p>`;
+  }else{
+    orderWrap.innerHTML = `
+      <table>
+        <thead><tr><th>الرقم</th><th>الزبون والهاتف</th><th>الولاية / البلدية</th><th>المنتجات</th><th>الإجمالي</th><th>الحالة</th></tr></thead>
+        <tbody>${orders.map(o => `
+          <tr>
+            <td><b>${esc(o.id)}</b><br><small style="color:var(--muted)">${esc(o.date)}</small></td>
+            <td>${esc(o.customer)}<br><small style="color:var(--gold)">${esc(o.phone)}</small></td>
+            <td>${esc(o.wilaya)}<br><small style="color:var(--muted)">${esc(o.commune)} — ${esc(o.deliveryType)}</small></td>
+            <td style="font-size:12px">${o.items.map(i => `${esc(i.name)} × ${i.qty}`).join("<br>")}</td>
+            <td><b>${fmt(o.total)}</b></td>
+            <td>
+              <select aria-label="تغيير حالة الطلب ${esc(o.id)}" onchange="updateOrderStatus('${esc(o.id)}',this.value)" style="background:#111;color:var(--cream);border:1px solid var(--line);padding:6px">
+                ${ORDER_STATUSES.map(st => `<option ${o.status===st?'selected':''}>${st}</option>`).join("")}
+              </select>
+            </td>
+          </tr>`).join("")}
+        </tbody>
+      </table>`;
+  }
+}
+
+function updateOrderStatus(orderId, status){
+  const o = orders.find(x => x.id === orderId);
+  if(o){ o.status = status; saveAll(); toast("تم تحديث حالة الطلب إلى: " + status); }
+}
+
+function editProduct(id){
+  const p = products.find(x => x.id === id);
+  if(!p) return;
+  document.getElementById("editId").value = p.id;
+  document.getElementById("pname").value = p.name;
+  document.getElementById("pprice").value = p.price;
+  document.getElementById("pcat").value = p.cat;
+  document.getElementById("pbrand").value = p.brand;
+  document.getElementById("ptype").value = p.type;
+  document.getElementById("porigin").value = p.origin;
+  document.getElementById("pstock").value = p.stock;
+  document.getElementById("pauth").value = p.auth;
+  setImagePreview(p.img || "");
+  document.getElementById("pdesc").value = p.desc || "";
+  document.getElementById("formTitle").textContent = "تعديل المنتج: " + p.name;
+  document.getElementById("saveProdBtn").textContent = "حفظ التعديلات";
+  document.getElementById("cancelEditBtn").classList.remove("hidden");
+  document.getElementById("productForm").scrollIntoView({behavior:"smooth"});
+}
+
+function cancelEdit(){
+  document.getElementById("productForm").reset();
+  clearProductImage();
+  document.getElementById("editId").value = "";
+  document.getElementById("formTitle").textContent = "إضافة منتج جديد";
+  document.getElementById("saveProdBtn").textContent = "إضافة المنتج إلى المتجر";
+  document.getElementById("cancelEditBtn").classList.add("hidden");
+}
+
+document.getElementById("productForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const editId = Number(document.getElementById("editId").value);
+  const data = {
+    name:document.getElementById("pname").value.trim(),
+    price:Number(document.getElementById("pprice").value),
+    cat:document.getElementById("pcat").value,
+    brand:document.getElementById("pbrand").value.trim() || "Exclusive Collection",
+    type:document.getElementById("ptype").value,
+    origin:document.getElementById("porigin").value.trim() || "غير محدد",
+    stock:Number(document.getElementById("pstock").value),
+    auth:document.getElementById("pauth").value,
+    img:document.getElementById("pimg").value.trim(),
+    desc:document.getElementById("pdesc").value.trim()
+  };
+  if(!data.name || data.price < 0 || data.stock < 0){ toast("راجعي بيانات المنتج"); return; }
+  const backup = clone(products);
+  if(editId){
+    const idx = products.findIndex(x => x.id === editId);
+    if(idx !== -1) products[idx] = {id:editId, ...data};
+  }else{
+    products.push({id:Math.max(0,...products.map(x => x.id)) + 1, ...data});
+  }
+  if(!saveAll()){
+    products = backup;
+    return;
+  }
+  toast(editId ? "تم تحديث المنتج بنجاح" : "أُضيف المنتج وحُفظ محلياً");
+  cancelEdit();
+  renderStore();
+  refreshAdmin();
+});
+
+function delProduct(id){
+  if(!confirm("هل تريد حذف هذا المنتج من المتجر؟")) return;
+  products = products.filter(p => p.id !== id);
+  syncCartBadge();
+  renderStore();
+  refreshAdmin();
+  toast("حُذف المنتج من النموذج");
+}
+
+function resetDemoData(){
+  if(!confirm("سيؤدي هذا إلى إعادة ضبط المنتجات وحذف الطلبات التجريبية. هل أنت متأكد؟")) return;
+  products = clone(DEFAULT_PRODUCTS);
+  cart = [];
+  orders = [];
+  saveAll();
+  syncCartBadge();
+  renderStore();
+  refreshAdmin();
+  toast("تمت إعادة ضبط بيانات التجربة");
+}
+
+let toastTimer;
+function toast(s){
+  const x = document.getElementById("toast");
+  x.textContent = s;
+  x.style.display = "block";
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => x.style.display = "none", 2800);
+}
+
+// Global listeners
+document.getElementById("pimgFile").addEventListener("change", e => compressAndSetImage(e.target.files[0]));
+document.getElementById("pimgCam").addEventListener("change", e => compressAndSetImage(e.target.files[0]));
+document.getElementById("searchInput").addEventListener("input", renderStore);
+document.getElementById("sortSelect").addEventListener("change", renderStore);
+document.addEventListener("keydown", e => {
+  if(e.key === "Escape"){
+    document.querySelectorAll(".overlay").forEach(el => el.style.display = "none");
+  }
+});
+document.querySelectorAll(".overlay").forEach(ov => {
+  ov.addEventListener("click", e => { if(e.target === ov) ov.style.display = "none"; });
+});
+
+// Init
+document.getElementById("cWilaya").innerHTML = WILAYAS.map(w => `<option value="${esc(w)}">${esc(w)}</option>`).join("");
+document.getElementById("cWilaya").value = "16 الجزائر";
+renderPills();
+syncCartBadge();
+renderStore();
+refreshAdmin();
+</script>
+</body>
+</html>
