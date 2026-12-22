@@ -214,6 +214,8 @@ nav{gap:15px}
     <a href="#products" onclick="selectCategory('الهدايا');closeNav();return false">الهدايا</a>
     <a href="#products" onclick="selectCategory('الأطفال');closeNav();return false">الأطفال</a>
     <a href="#products" onclick="selectCategory('أجهزة كهربائية');closeNav();return false">الأجهزة</a>
+    <a href="#products" onclick="selectCategory('الحلاقة والتصفيف');closeNav();return false">الحلاقة والتصفيف</a>
+    <a href="#products" onclick="selectCategory('مواد أخرى');closeNav();return false">مواد أخرى</a>
     <a href="#select" onclick="closeNav()">ÉCLAT SELECT</a>
   </nav>
   <div class="head-actions">
@@ -271,6 +273,8 @@ nav{gap:15px}
       <button class="cat" onclick="selectCategory('الهدايا')"><b>الهدايا</b><small>GIFT SETS</small></button>
       <button class="cat" onclick="selectCategory('الأطفال')"><b>الأطفال</b><small>KIDS</small></button>
       <button class="cat" onclick="selectCategory('أجهزة كهربائية')"><b>أجهزة كهربائية</b><small>APPLIANCES</small></button>
+      <button class="cat" onclick="selectCategory('الحلاقة والتصفيف')"><b>الحلاقة والتصفيف</b><small>BARBER &amp; STYLING</small></button>
+      <button class="cat" onclick="selectCategory('مواد أخرى')"><b>مواد أخرى</b><small>MORE</small></button>
     </div>
   </section>
 
@@ -360,7 +364,7 @@ nav{gap:15px}
             <input type="hidden" id="editId">
             <div class="field"><label for="pname">اسم المنتج</label><input id="pname" required></div>
             <div class="field"><label for="pprice">السعر بالدينار الجزائري</label><input id="pprice" type="number" min="0" required></div>
-            <div class="field"><label for="pcat">التصنيف</label><select id="pcat"><option>العطور</option><option>المكياج</option><option>العناية بالبشرة</option><option>الهدايا</option><option>الأطفال</option><option>أجهزة كهربائية</option></select></div>
+            <div class="field"><label for="pcat">التصنيف</label><select id="pcat"><option>العطور</option><option>المكياج</option><option>العناية بالبشرة</option><option>الهدايا</option><option>الأطفال</option><option>أجهزة كهربائية</option><option>الحلاقة والتصفيف</option><option>مواد أخرى</option></select></div>
             <div class="field"><label for="pbrand">العلامة التجارية</label><input id="pbrand" placeholder="مثال: Exclusive Collection"></div>
             <div class="field"><label for="ptype">نوع الملكية</label><select id="ptype"><option value="brand">علامة تجارية معروفة</option><option value="own">علامتي الخاصة — Exclusive Collection</option><option value="select">اختيار ÉCLAT SELECT</option></select></div>
             <div class="field"><label for="porigin">بلد المنشأ</label><input id="porigin" placeholder="مثال: الجزائر أو فرنسا"></div>
@@ -534,7 +538,10 @@ const DEFAULT_PRODUCTS = [
   {id:5,name:"لوشن أطفال لطيف",brand:"ÉCLAT SELECT",cat:"الأطفال",type:"select",origin:"الجزائر",price:1800,stock:6,auth:"لم يتم التحقق بعد",img:"",desc:"لوشن مرطب بتركيبة لطيفة للعناية اليومية بالأطفال. منتج تجريبي يمكن تعديله."},
   {id:6,name:"طقم عناية للأطفال",brand:"Exclusive Collection",cat:"الأطفال",type:"own",origin:"الجزائر",price:3200,stock:4,auth:"منتج بعلامتي الخاصة",img:"",desc:"طقم عناية في علبة أنيقة مناسب للإهداء. منتج تجريبي يمكن تعديله."},
   {id:7,name:"مجفف شعر احترافي",brand:"علامة تجريبية",cat:"أجهزة كهربائية",type:"brand",origin:"غير محدد",price:6500,stock:5,auth:"لم يتم التحقق بعد",img:"",desc:"مجفف شعر بقوة عالية وعدة درجات حرارة وسرعات. منتج تجريبي يمكن تعديله."},
-  {id:8,name:"مكواة شعر سيراميك",brand:"علامة تجريبية",cat:"أجهزة كهربائية",type:"brand",origin:"غير محدد",price:5200,stock:4,auth:"لم يتم التحقق بعد",img:"",desc:"مكواة بألواح سيراميك وتحكم بالحرارة لتمليس سريع. منتج تجريبي يمكن تعديله."}
+  {id:8,name:"مكواة شعر سيراميك",brand:"علامة تجريبية",cat:"أجهزة كهربائية",type:"brand",origin:"غير محدد",price:5200,stock:4,auth:"لم يتم التحقق بعد",img:"",desc:"مكواة بألواح سيراميك وتحكم بالحرارة لتمليس سريع. منتج تجريبي يمكن تعديله."},
+  {id:9,name:"جل تصفيف الشعر",brand:"علامة تجريبية",cat:"الحلاقة والتصفيف",type:"brand",origin:"غير محدد",price:1200,stock:8,auth:"لم يتم التحقق بعد",img:"",desc:"جل بتثبيت قوي ولمعان طبيعي لتصفيف الشعر. منتج تجريبي يمكن تعديله."},
+  {id:10,name:"زيت العناية باللحية",brand:"علامة تجريبية",cat:"الحلاقة والتصفيف",type:"brand",origin:"غير محدد",price:1500,stock:6,auth:"لم يتم التحقق بعد",img:"",desc:"زيت لترطيب اللحية وتنعيمها بعد الحلاقة. منتج تجريبي يمكن تعديله."},
+  {id:11,name:"مستلزمات متنوعة",brand:"علامة تجريبية",cat:"مواد أخرى",type:"brand",origin:"غير محدد",price:900,stock:10,auth:"لم يتم التحقق بعد",img:"",desc:"منتج تجريبي ضمن قسم مواد أخرى، يمكن تعديله أو حذفه."}
 ];
 
 const WILAYAS = [
@@ -548,7 +555,7 @@ const WILAYAS = [
 ];
 const SOUTH_CODES = new Set(["01","08","11","30","32","33","37","39","45","47","49","50","52","53","54","55","56","57","58"]);
 const ORDER_STATUSES = ["جديد","قيد التأكيد","مؤكد","مشحون","مُسلَّم","مرتجع"];
-const CATEGORIES = ["الكل","العطور","المكياج","العناية بالبشرة","الهدايا","الأطفال","أجهزة كهربائية"];
+const CATEGORIES = ["الكل","العطور","المكياج","العناية بالبشرة","الهدايا","الأطفال","أجهزة كهربائية","الحلاقة والتصفيف","مواد أخرى"];
 
 const STORAGE_KEYS = {
   products: "eclat_products_v4",
