@@ -4,7 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#11100f">
-<title>ÉCLAT BEAUTY — Store & Admin Preview v4</title>
+<title>ÉCLAT BEAUTY | عطور ومستحضرات عناية وأجهزة تجميل</title>
+<meta name="description" content="متجر ÉCLAT BEAUTY: عطور، مكياج، عناية بالبشرة، هدايا وأجهزة كهربائية للتجميل مع توصيل إلى ولايات الجزائر والدفع عند الاستلام.">
+<meta property="og:title" content="ÉCLAT BEAUTY — تألّقك بلمسة استثنائية"><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2311100f'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23d8b978' font-family='Georgia'%3E%C3%89%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#11100f;
@@ -53,7 +58,7 @@ h1 span{color:var(--gold);font-style:italic}
 .bottle:after{content:"ÉCLAT";position:absolute;top:70px;left:0;right:0;text-align:center;color:#f4eee4;text-shadow:0 1px 4px #000;font:18px Georgia;letter-spacing:2px}
 .section{padding:42px 5%}
 .section h2{font:30px Georgia;margin:8px 0 20px}
-.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
 .cat{padding:22px;background:linear-gradient(130deg,#33271c,#191613);border:1px solid var(--line);min-height:110px;text-align:right;width:100%;transition:.2s}
 .cat:hover,.cat.active{border-color:var(--gold);background:linear-gradient(130deg,#443323,#211c17)}
 .cat b{color:var(--gold);font:21px Georgia;display:block}
@@ -158,6 +163,23 @@ td{color:#e7ddcf}
   .formgrid{grid-template-columns:1fr}
   .field.full{grid-column:auto}
 }
+
+html{scroll-behavior:smooth}::selection{background:var(--gold);color:#17130d}
+body,button,input,select,textarea{font-family:Tajawal,system-ui,Tahoma,Arial,sans-serif}
+h1,.section h2{font-family:Tajawal,Georgia,serif;font-weight:700}
+.product{transition:transform .25s,box-shadow .25s,border-color .25s}
+.product:hover{transform:translateY(-5px);box-shadow:0 16px 36px #000a;border-color:var(--gold)}
+.cat{transition:transform .25s,border-color .25s}.cat:hover{transform:translateY(-3px)}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1px;background:var(--line);border-block:1px solid var(--line);margin:0}
+.trust div{background:var(--panel);padding:20px 18px;text-align:center}
+.trust b{display:block;color:var(--gold);font-size:15px;margin-bottom:4px}.trust span{color:var(--muted);font-size:12.5px}
+#storeFooter{flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:28px}
+.ft-col{display:flex;flex-direction:column;gap:9px;font-size:13px;color:var(--muted)}.ft-col b{color:var(--gold);margin-bottom:3px}.ft-col a:hover{color:var(--gold)}
+.ft-bottom{flex-basis:100%;border-top:1px solid var(--line);padding-top:16px;font-size:12px;color:var(--muted);text-align:center}
+#toTop{position:fixed;bottom:18px;right:18px;z-index:15;width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);background:var(--bg);color:var(--gold);font-size:18px;opacity:0;pointer-events:none;transition:opacity .3s}
+#toTop.show{opacity:1;pointer-events:auto}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.product,.cat{transition:none}}
 </style>
 </head>
 <body>
@@ -186,10 +208,17 @@ td{color:#e7ddcf}
       <div class="eyebrow">YOUR BEAUTY, YOUR SIGNATURE</div>
       <h1>اكتشفي <span>تألّقك</span><br>بلمسة استثنائية</h1>
       <p>عطور تعبّر عن حضورك، ومستحضرات عناية تضيف إلى روتينك لحظات من الرفاهية. اكتشفي مجموعتنا المختارة بعناية مع توصيل موثوق ودفع عند الاستلام.</p>
-      <a class="btn gold" href="#products">اكتشفي المجموعة</a>
+      <a class="btn gold" href="#products">اكتشفي المجموعة</a> <a class="btn" href="#categories">تصفّحي الأقسام</a>
     </div>
     <div class="visual" aria-hidden="true"><div class="bottle"></div></div>
   </section>
+
+  <div class="trust">
+    <div><b>توصيل إلى 58 ولاية</b><span>مع حساب رسوم التوصيل عند الطلب</span></div>
+    <div><b>الدفع عند الاستلام</b><span>لا حاجة لبطاقة بنكية</span></div>
+    <div><b>توثيق مصدر المنتجات</b><span>بيانات العلامة والمنشأ واضحة</span></div>
+    <div><b>تأكيد قبل الشحن</b><span>نراجع طلبك معك أولاً</span></div>
+  </div>
 
   <section class="section" id="categories">
     <div class="eyebrow">CURATED FOR YOU</div>
@@ -199,6 +228,8 @@ td{color:#e7ddcf}
       <button class="cat" onclick="selectCategory('المكياج')"><b>المكياج</b><small>MAKEUP</small></button>
       <button class="cat" onclick="selectCategory('العناية بالبشرة')"><b>العناية بالبشرة</b><small>SKINCARE</small></button>
       <button class="cat" onclick="selectCategory('الهدايا')"><b>الهدايا</b><small>GIFT SETS</small></button>
+      <button class="cat" onclick="selectCategory('الأطفال')"><b>الأطفال</b><small>KIDS</small></button>
+      <button class="cat" onclick="selectCategory('أجهزة كهربائية')"><b>أجهزة كهربائية</b><small>APPLIANCES</small></button>
     </div>
   </section>
 
@@ -228,9 +259,11 @@ td{color:#e7ddcf}
 
 <footer id="storeFooter">
   <div class="brand">ÉCLAT BEAUTY</div>
-  <span>توصيل إلى جميع ولايات الجزائر (69 ولاية) • الدفع عند الاستلام</span>
-  <span>© ÉCLAT BEAUTY — نسخة معاينة تجريبية</span>
+  <div class="ft-col"><b>تسوّقي</b><a href="#categories">الأقسام</a><a href="#products">كل المنتجات</a><a href="#select">ÉCLAT SELECT</a></div>
+  <div class="ft-col"><b>الخدمة</b><span>توصيل إلى 58 ولاية</span><span>الدفع عند الاستلام</span><span>تأكيد الطلب قبل الشحن</span></div>
+  <div class="ft-bottom">© 2026 ÉCLAT BEAUTY • نسخة تجريبية</div>
 </footer>
+<button id="toTop" aria-label="العودة إلى الأعلى" onclick="scrollTo({top:0,behavior:'smooth'})">↑</button>
 
 <section id="admin" aria-label="لوحة الإدارة">
   <div class="admin-head">
@@ -275,7 +308,7 @@ td{color:#e7ddcf}
             <input type="hidden" id="editId">
             <div class="field"><label for="pname">اسم المنتج</label><input id="pname" required></div>
             <div class="field"><label for="pprice">السعر بالدينار الجزائري</label><input id="pprice" type="number" min="0" required></div>
-            <div class="field"><label for="pcat">التصنيف</label><select id="pcat"><option>العطور</option><option>المكياج</option><option>العناية بالبشرة</option><option>الهدايا</option></select></div>
+            <div class="field"><label for="pcat">التصنيف</label><select id="pcat"><option>العطور</option><option>المكياج</option><option>العناية بالبشرة</option><option>الهدايا</option><option>الأطفال</option><option>أجهزة كهربائية</option></select></div>
             <div class="field"><label for="pbrand">العلامة التجارية</label><input id="pbrand" placeholder="مثال: Exclusive Collection"></div>
             <div class="field"><label for="ptype">نوع الملكية</label><select id="ptype"><option value="brand">علامة تجارية معروفة</option><option value="own">علامتي الخاصة — Exclusive Collection</option><option value="select">اختيار ÉCLAT SELECT</option></select></div>
             <div class="field"><label for="porigin">بلد المنشأ</label><input id="porigin" placeholder="مثال: فرنسا"></div>
@@ -355,6 +388,16 @@ td{color:#e7ddcf}
             <div class="field"><label>الامتثال القانوني</label><input value="رمز CNRC: 607074 • نطاق .com.dz • استضافة محلية" disabled></div>
           </div>
         </div>
+        <div class="panel">
+          <h3>تغيير رمز الإدارة</h3>
+          <div class="formgrid">
+            <div class="field"><label for="pinCur">الرمز الحالي</label><input id="pinCur" type="password" autocomplete="off"></div>
+            <div class="field"><label for="pinNew">الرمز الجديد (4 أحرف أو أرقام على الأقل)</label><input id="pinNew" type="password" autocomplete="off"></div>
+            <div class="field"><label for="pinConf">تأكيد الرمز الجديد</label><input id="pinConf" type="password" autocomplete="off"></div>
+            <div class="field" style="align-self:end"><button class="btn gold" type="button" onclick="changePin()">حفظ الرمز الجديد</button></div>
+          </div>
+          <p style="color:var(--muted);font-size:12px;line-height:1.8">الرمز يُحفظ على هذا الجهاز وهذا المتصفح فقط، وهو حماية بسيطة للنسخة التجريبية وليس أماناً حقيقياً. إن نسيته فامسح بيانات الموقع من إعدادات المتصفح ليعود الرمز 1234.</p>
+        </div>
       </div>
     </div>
   </div>
@@ -368,8 +411,9 @@ td{color:#e7ddcf}
       <button class="btn small muted" onclick="hide('loginOverlay')">إغلاق</button>
     </div>
     <p style="color:var(--muted);font-size:13px">للعرض فقط؛ لا يوجد تحقق أمني حقيقي في هذه النسخة المحلية.</p>
-    <label for="demoPin">رمز العرض (1234)</label>
-    <input id="demoPin" type="password" placeholder="اكتب 1234" onkeydown="if(event.key==='Enter')login()">
+    <label for="demoPin">رمز الدخول</label>
+    <p id="pinHint" style="color:var(--muted);font-size:12px;margin:4px 0">الرمز الافتراضي: 1234 (غيّره من الإعدادات)</p>
+    <input id="demoPin" type="password" placeholder="رمز الدخول" onkeydown="if(event.key==='Enter')login()">
     <button class="btn gold" style="width:100%" onclick="login()">فتح لوحة العرض</button>
   </div>
 </div>
@@ -434,7 +478,11 @@ const DEFAULT_PRODUCTS = [
   {id:1,name:"عطر Éclat Élégance",brand:"Exclusive Collection",cat:"العطور",type:"own",origin:"غير محدد",price:4800,stock:12,auth:"منتج بعلامتي الخاصة",img:"",desc:"ماء عطر بلمسة دافئة وأنيقة تدوم طويلاً، مناسب للاستخدام اليومي والمناسبات."},
   {id:2,name:"كريم ترطيب فاخر",brand:"ÉCLAT SELECT",cat:"العناية بالبشرة",type:"select",origin:"غير محدد",price:2600,stock:8,auth:"لم يتم التحقق بعد",img:"",desc:"تركيبة مرطبة خفيفة تمنح البشرة نعومة وإشراقة متوازنة."},
   {id:3,name:"عطر Rose Mystique",brand:"علامة تجريبية",cat:"العطور",type:"brand",origin:"غير محدد",price:5200,stock:5,auth:"لم يتم التحقق بعد",img:"",desc:"مزيج زهري شرقي ناعم بطابع فاخر وحضور متميز."},
-  {id:4,name:"مجموعة العناية اليومية",brand:"ÉCLAT SELECT",cat:"الهدايا",type:"select",origin:"غير محدد",price:3900,stock:2,auth:"لم يتم التحقق بعد",img:"",desc:"طقم هدايا متكامل في علبة أنيقة مناسب للإهداء في مختلف المناسبات."}
+  {id:4,name:"مجموعة العناية اليومية",brand:"ÉCLAT SELECT",cat:"الهدايا",type:"select",origin:"غير محدد",price:3900,stock:2,auth:"لم يتم التحقق بعد",img:"",desc:"طقم هدايا متكامل في علبة أنيقة مناسب للإهداء في مختلف المناسبات."},
+  {id:5,name:"لوشن أطفال لطيف",brand:"ÉCLAT SELECT",cat:"الأطفال",type:"select",origin:"غير محدد",price:1800,stock:6,auth:"لم يتم التحقق بعد",img:"",desc:"لوشن مرطب بتركيبة لطيفة للعناية اليومية بالأطفال. منتج تجريبي يمكن تعديله."},
+  {id:6,name:"طقم عناية للأطفال",brand:"Exclusive Collection",cat:"الأطفال",type:"own",origin:"غير محدد",price:3200,stock:4,auth:"منتج بعلامتي الخاصة",img:"",desc:"طقم عناية في علبة أنيقة مناسب للإهداء. منتج تجريبي يمكن تعديله."},
+  {id:7,name:"مجفف شعر احترافي",brand:"علامة تجريبية",cat:"أجهزة كهربائية",type:"brand",origin:"غير محدد",price:6500,stock:5,auth:"لم يتم التحقق بعد",img:"",desc:"مجفف شعر بقوة عالية وعدة درجات حرارة وسرعات. منتج تجريبي يمكن تعديله."},
+  {id:8,name:"مكواة شعر سيراميك",brand:"علامة تجريبية",cat:"أجهزة كهربائية",type:"brand",origin:"غير محدد",price:5200,stock:4,auth:"لم يتم التحقق بعد",img:"",desc:"مكواة بألواح سيراميك وتحكم بالحرارة لتمليس سريع. منتج تجريبي يمكن تعديله."}
 ];
 
 const WILAYAS = [
@@ -448,7 +496,7 @@ const WILAYAS = [
 ];
 const SOUTH_CODES = new Set(["01","08","11","30","32","33","37","39","45","47","49","50","52","53","54","55","56","57","58"]);
 const ORDER_STATUSES = ["جديد","قيد التأكيد","مؤكد","مشحون","مُسلَّم","مرتجع"];
-const CATEGORIES = ["الكل","العطور","المكياج","العناية بالبشرة","الهدايا"];
+const CATEGORIES = ["الكل","العطور","المكياج","العناية بالبشرة","الهدايا","الأطفال","أجهزة كهربائية"];
 
 const STORAGE_KEYS = {
   products: "eclat_products_v4",
@@ -781,8 +829,20 @@ document.getElementById("checkoutForm").addEventListener("submit", e => {
 
 function hide(id){ document.getElementById(id).style.display = "none"; }
 function openLogin(){ document.getElementById("loginOverlay").style.display = "flex"; }
-function login(){
-  if(document.getElementById("demoPin").value !== "1234"){ toast("رمز العرض غير صحيح (اكتب 1234)"); return; }
+const PIN_KEY = "eclat_admin_pin_v4";
+async function sha(t){
+  try{
+    const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode("eclat:"+t));
+    return Array.from(new Uint8Array(b)).map(x=>x.toString(16).padStart(2,"0")).join("");
+  }catch(e){ return "p:"+t; }
+}
+function getPinHash(){ try{ return localStorage.getItem(PIN_KEY); }catch(e){ return null; } }
+async function pinOk(v){ const h = getPinHash(); return h ? (await sha(v)) === h : v === "1234"; }
+function updatePinHint(){ const el = document.getElementById("pinHint"); if(el) el.style.display = getPinHash() ? "none" : "block"; }
+async function login(){
+  const inp = document.getElementById("demoPin");
+  if(!(await pinOk(inp.value))){ toast("رمز الدخول غير صحيح"); return; }
+  inp.value = "";
   hide("loginOverlay");
   document.getElementById("store").style.display = "none";
   document.getElementById("storeFooter").style.display = "none";
@@ -790,6 +850,27 @@ function login(){
   refreshAdmin();
   window.scrollTo(0,0);
 }
+async function changePin(){
+  const g = id => document.getElementById(id).value;
+  const cur = g("pinCur"), n = g("pinNew"), c = g("pinConf");
+  if(!(await pinOk(cur))){ toast("الرمز الحالي غير صحيح"); return; }
+  if(n.length < 4){ toast("الرمز الجديد قصير: 4 أحرف على الأقل"); return; }
+  if(n === "1234"){ toast("اختر رمزاً مختلفاً عن الرمز الافتراضي"); return; }
+  if(n !== c){ toast("تأكيد الرمز غير مطابق"); return; }
+  try{ localStorage.setItem(PIN_KEY, await sha(n)); }catch(e){ toast("تعذّر حفظ الرمز على هذا المتصفح"); return; }
+  ["pinCur","pinNew","pinConf"].forEach(i => document.getElementById(i).value = "");
+  updatePinHint();
+  toast("تم تغيير رمز الإدارة");
+}
+document.addEventListener("DOMContentLoaded", updatePinHint);
+(function(){
+  try{
+    const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), {threshold:.08});
+    document.querySelectorAll("#store .section").forEach(el => { el.classList.add("rv"); io.observe(el); });
+  }catch(e){}
+  const b = document.getElementById("toTop");
+  if(b) addEventListener("scroll", () => b.classList.toggle("show", scrollY > 700), {passive:true});
+})();
 function showStore(){
   document.getElementById("admin").style.display = "none";
   document.getElementById("store").style.display = "block";
